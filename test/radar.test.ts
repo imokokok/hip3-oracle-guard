@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   classify, notionalUsd, deviationBps, tombstoneDexs,
   RED_DEV_BPS, RED_OI_USD, YELLOW_DEV_BPS, TRAP_VOL_USD, TOMBSTONE_MIN_SNAPSHOTS,
+  shortAsset, marketKey,
 } from '../scripts/radar-core.mjs';
 
 // 构造一个市场行（字段语义与 sample-oracles.mjs 的快照一致）
@@ -123,5 +124,22 @@ describe('tombstoneDexs — 96 快照窗口的 DEX 级墓志铭', () => {
       d.assets[0] = asset({ openInterest: '0', dayNtlVlm: String(TRAP_VOL_USD + 1) });
     }
     expect(tombstoneDexs(snaps).has('quiet')).toBe(false);
+  });
+});
+
+describe('marketKey / shortAsset（台账·状态页·检查页三处共用的键语义）', () => {
+  it('asset 自带 dex 前缀 → 去冗余（xyz + xyz:ICE → xyz:ICE）', () => {
+    expect(marketKey('xyz', 'xyz:ICE')).toBe('xyz:ICE');
+    expect(shortAsset('xyz', 'xyz:ICE')).toBe('ICE');
+  });
+  it('asset 不带前缀 → 原样拼接（io + GOOGL → io:GOOGL）', () => {
+    expect(marketKey('io', 'GOOGL')).toBe('io:GOOGL');
+  });
+  it('前缀相似的 DEX 不误伤（io + ion:GOOGL → io:ion:GOOGL，语义上不会出现但不得截错）', () => {
+    expect(marketKey('io', 'ion:GOOGL')).toBe('io:ion:GOOGL');
+  });
+  it('null/undefined asset → 空串兜底', () => {
+    expect(shortAsset('xyz', null)).toBe('');
+    expect(marketKey('xyz', undefined)).toBe('xyz:');
   });
 });

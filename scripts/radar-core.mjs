@@ -37,6 +37,18 @@ export function deviationBps(oraclePx, markPx) {
   return Math.abs(o - m) / m * 10000;
 }
 
+// Hyperliquid 的 asset 名自带 dex 前缀（快照里 asset="xyz:ICE"、dex="xyz"）。
+// 市场键在台账、状态页与浏览器端检查页三处共用——键漂移意味着事件对不上号，
+// 因此 shortAsset/marketKey 收敛到本模块（唯一分级源）一并维护。
+export function shortAsset(dex, asset) {
+  const a = String(asset ?? '');
+  return a.startsWith(`${dex}:`) ? a.slice(dex.length + 1) : a;
+}
+
+export function marketKey(dex, asset) {
+  return `${dex}:${shortAsset(dex, asset)}`;
+}
+
 // OI 名义估算：Hyperliquid assetCtxs.openInterest 以基础单位计
 // （股票=股、指数=指数单位、商品=合约基础量），qty × markPx 即名义美元。
 // 跨 asset 类别的单位校准是本页的主要工时项，见规格文档 §4。

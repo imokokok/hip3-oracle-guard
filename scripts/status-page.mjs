@@ -144,7 +144,12 @@ function incidentRow(i) {
   const peakDev = i.peakDevBps !== null && i.peakDevBps !== undefined ? `${i.peakDevBps.toFixed(1)}bps` : '—';
   const evidence = i.peakSnapshot ? `<a href="./snapshots/${esc(i.peakSnapshot)}">${peakDev}</a>` : peakDev;
   const statusBadge = i.status === 'open' ? '<span class="badge crit">OPEN</span>' : '<span class="badge done">resolved</span>';
-  return `<tr class="${cls}"><td>${incidentName(i)} <span class="meta">#${i.episode ?? 1}</span></td><td>${statusBadge}</td><td class="num">${fmtTs(i.openedAt)}</td><td class="num">${fmtTs(i.lastSeenAt)}</td><td class="num">${fmtTs(i.resolvedAt)}</td><td>${esc(i.peakGrade ?? '—')}</td><td class="num">${evidence}</td><td class="num">${fmtUsd(i.peakNotionalUsd)}</td></tr>`;
+  const isMarket = i.asset !== '*' && !(i.name ?? '').endsWith(':*');
+  // 市场级事件名 → 检查页深链（实时分级 + episode 历史一页看完）；DEX 级不链接
+  const nameHtml = isMarket
+    ? `<a href="./check.html?market=${encodeURIComponent(i.key)}">${incidentName(i)}</a>`
+    : incidentName(i);
+  return `<tr class="${cls}"><td>${nameHtml} <span class="meta">#${i.episode ?? 1}</span></td><td>${statusBadge}</td><td class="num">${fmtTs(i.openedAt)}</td><td class="num">${fmtTs(i.lastSeenAt)}</td><td class="num">${fmtTs(i.resolvedAt)}</td><td>${esc(i.peakGrade ?? '—')}</td><td class="num">${evidence}</td><td class="num">${fmtUsd(i.peakNotionalUsd)}</td></tr>`;
 }
 const incidentRows = [...openIncidents, ...resolvedIncidents].map(incidentRow).join('\n');
 const incidentBlock = incidents.length

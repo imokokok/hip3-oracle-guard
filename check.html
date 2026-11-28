@@ -83,7 +83,7 @@ Same grading logic as the <a href="./">risk radar</a> (imported from the same so
 </div>
 
 <script type="module">
-import { classify } from './radar-core.mjs';
+import { classify, marketKey } from './radar-core.mjs';
 
 const $ = (id) => document.getElementById(id);
 const INFO = 'https://api.hyperliquid.xyz/info';
@@ -123,9 +123,9 @@ async function loadMarkets() {
   const failed = results.filter((r) => r.status === 'rejected').length;
   const all = results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
   for (const a of all) {
-    // 市场键与台账 eventKey 同构：Hyperliquid 的 asset 名自带 dex 前缀，去掉冗余
-    const short = String(a.asset ?? '').startsWith(`${a.dex}:`) ? String(a.asset).slice(a.dex.length + 1) : String(a.asset);
-    const key = `${a.dex}:${short}`;
+    // 市场键与台账 eventKey 同源（radar-core.marketKey）：Hyperliquid 的 asset
+    // 名自带 dex 前缀，键生成逻辑不在本页复制，杜绝漂移
+    const key = marketKey(a.dex, a.asset);
     const c = classify(a);
     state.byKey.set(key, { ...a, grade: c.grade, devBps: c.devBps, notionalUsd: c.notionalUsd, reason: c.reason });
     state.markets.push({ key, notionalUsd: c.notionalUsd ?? 0 });

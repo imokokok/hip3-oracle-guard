@@ -28,7 +28,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { classify, tombstoneDexs, TOMBSTONE_WINDOW } from './radar-core.mjs';
+import { classify, tombstoneDexs, TOMBSTONE_WINDOW, marketKey } from './radar-core.mjs';
 
 /** 连续缺席多少个采样点才判 resolved（30 分钟采样 → 3 ≈ 90 分钟）。 */
 export const RESOLVE_SNAPSHOTS = 3;
@@ -39,14 +39,11 @@ const SEVERITY = { red: 3, yellow: 2, trap: 1 };
 
 // Hyperliquid 的 asset 名自带 dex 前缀（快照里 asset="xyz:ICE"、dex="xyz"），
 // 事件键与显示名去掉冗余前缀——id 读作 xyz:ICE#1，不是 xyz:xyz:ICE#1。
-function shortAsset(dex, asset) {
-  const a = String(asset ?? '');
-  return a.startsWith(`${dex}:`) ? a.slice(dex.length + 1) : a;
-}
+// 前缀处理（shortAsset/marketKey）已收敛到 radar-core，与检查页同源。
 
 /** 事件键：市场 = dex:asset（去冗余前缀），DEX 墓碑 = dex:*。 */
 export function eventKey(row) {
-  return row.grade === 'tombstone' ? `${row.dex}:*` : `${row.dex}:${shortAsset(row.dex, row.asset)}`;
+  return row.grade === 'tombstone' ? `${row.dex}:*` : marketKey(row.dex, row.asset);
 }
 
 /** 采样时刻 → data 分支上的证据快照文件名（与 sample-oracles.mjs 命名一致）。 */
