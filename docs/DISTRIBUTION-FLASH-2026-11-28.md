@@ -1,19 +1,19 @@
 # Distribution Flash — 2026-11-28 (paste-and-post)
 
-> ⚠️ Every post below is time-sensitive. Before posting, glance at the radar page (https://imokokok.github.io/hip3-oracle-guard/) and swap numbers if NVDA/SOXL have resolved. Data below is anchored to `incidents.jsonl` as of 2026-11-28 ~15:00 UTC.
+> ⚠️ Numbers re-verified against the ledger at **2026-11-28 16:10 UTC**: NVDA #2 and SOXL #3 have **resolved** (both ~95 min) — Post 1 uses the resolved framing below. All 5 red episodes to date are resolved; current open leaders are yellow-band, low-OI (io:GPRO 169bps at ~zero OI — "deviation without exposure"). Glance at the radar page before posting: https://imokokok.github.io/hip3-oracle-guard/
 
-## Post 1 — X (anchor: NVDA, largest red on record) — ✅ verified vs ledger as of 15:23 UTC, cleared to post
+## Post 1 — X (anchor: NVDA, largest red on record, resolved framing) — ✅ re-verified vs ledger 16:10 UTC, cleared to post
 
-**≤280 chars version (EN, 215 weighted chars):**
-
-```
-Largest red event we've measured on HIP-3: an hour ago xyz:NVDA crossed 21.7 bps oracle-mark deviation on $357M OI. Episode still open. Also live: xyz:SOXL's 3rd red episode in 36h. Recomputable from raw snapshots: https://imokokok.github.io/hip3-oracle-guard/
-```
-
-**≤280 chars version (中文, 180 weighted chars — 中文字符每个计 2):**
+**≤280 chars version (EN):**
 
 ```
-HIP-3 喂价风险实测：一小时前 xyz:NVDA 触发 oracle-mark 偏差 21.7bps，未平仓 $3.57 亿——开跑以来最大 red 事件，仍未平息。xyz:SOXL 36 小时内第 3 次触发 red。每个数字可从原始快照复算：https://imokokok.github.io/hip3-oracle-guard/
+Largest red event we've measured on HIP-3: xyz:NVDA hit 21.7 bps oracle-mark deviation on $357M OI — resolved in ~95 min. Same window: xyz:SOXL's 3rd red episode in 36h, also resolved. Append-only ledger, recomputable from raw snapshots: https://imokokok.github.io/hip3-oracle-guard/
+```
+
+**≤280 chars version (中文, 中文字符每个计 2):**
+
+```
+HIP-3 喂价风险实测：xyz:NVDA 触发 oracle-mark 偏差 21.7bps、未平仓 $3.57 亿——开跑以来最大 red 事件，约 95 分钟自行消解；同期 xyz:SOXL 36 小时内第 3 次 red，也已平息。台账只追加，每个数字可从原始快照复算：https://imokokok.github.io/hip3-oracle-guard/
 ```
 
 Then reply/quote it under any @HyperliquidX / @HyperFND post touching HIP-3 or oracle topics. Do not DM strangers.
@@ -58,10 +58,10 @@ Channel: X reply/DM to **@tradexyz** (verified via DefiLlama/perps.ai listings).
 Reporting, not pitching: we run an independent oracle-mark deviation
 radar over all HIP-3 markets. Your namespaces tonight:
 
-- xyz:NVDA — red, 21.7 bps on $357M OI (largest we've measured)
+- xyz:NVDA — red, 21.7 bps on $357M OI (largest we've measured), resolved in ~95 min; second NVDA episode of the day
 - xyz:SOXL — 3rd red episode in 36h (peaks 35.1 / 42.2 / 21.7 bps on
-  ~$114M OI); ep1/ep2 resolved, ep3 still open
-- xyz:ANT — red 27.1 bps on $257M OI, resolved in ~11h
+  ~$114M OI); all three resolved (each in ~1.5–2.5h)
+- xyz:ANT — red 27.1 bps on $257M OI, resolved in ~5h
 - Ambient yellow-band exposure: SKHX ($235M), MU ($153M), SKHY ($151M),
   NBIS ($66M), DRAM ($57M) all on watchlist
 
