@@ -92,10 +92,14 @@ jobs:
             cp .status/alarms.jsonl .data-branch/alarms.jsonl
             cp .status/feed.xml .data-branch/feed.xml
             cp incidents.jsonl .data-branch/incidents.jsonl
+            # pre-trade check page：前端直连公开 info API，分级逻辑与雷达同源
+            # （拷贝 scripts/radar-core.mjs 原文件，浏览器 ES module 直接 import，零漂移）
+            cp check.html .data-branch/check.html
+            cp scripts/radar-core.mjs .data-branch/radar-core.mjs
           else
             echo "::warning::radar page generation failed; data branch keeps previous page"
           fi
           cd .data-branch
-          git add snapshots index.html alarms.jsonl feed.xml incidents.jsonl
+          git add snapshots index.html alarms.jsonl feed.xml incidents.jsonl check.html radar-core.mjs
           git commit -m "snapshot $(date -u +%FT%TZ) [skip ci]" || echo "nothing to commit"
           git push origin HEAD:data

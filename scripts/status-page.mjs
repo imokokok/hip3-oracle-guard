@@ -238,7 +238,7 @@ details summary .meta { font-weight: 400; font-size: .78rem; color: #666; }
 a { color: #4a3fbf; }
 </style></head><body>
 <h1>HIP-3 Oracle Risk Radar</h1>
-<div class="sub">Observational view of every HIP-3 perp DEX oracle vs mark price on Hyperliquid · one question: where does real open interest sit against a misbehaving feed? · generated <strong>${esc(snap.sampledAt)}</strong> (UTC) · refreshed every 30 min via workflow_dispatch (external cron scheduler)</div>
+<div class="sub">Observational view of every HIP-3 perp DEX oracle vs mark price on Hyperliquid · one question: where does real open interest sit against a misbehaving feed? · <a href="./check.html">⚡ pre-trade check a single market live</a> · generated <strong>${esc(snap.sampledAt)}</strong> (UTC) · refreshed every 30 min via workflow_dispatch (external cron scheduler)</div>
 <div class="summary">
   <div class="card"><div class="v">${fmtUsd(totalVol)}</div><div class="k">24h volume</div></div>
   <div class="card"><div class="v" style="color:#b03028">${reds.length}</div><div class="k">red markets</div></div>
