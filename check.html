@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-trade Oracle Check — HIP-3 Oracle Risk Radar</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { font: 14px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; color: #1a1a2e; background: #fafafa; margin: 0; padding: 2rem; max-width: 46rem; margin-inline: auto; }
+h1 { font-size: 1.4rem; margin: 0 0 .25rem; }
+.sub { color: #555; margin-bottom: 1.25rem; }
+.sub a { color: #4a3fbf; }
+.searchbox { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.searchbox input { flex: 1; font: inherit; padding: .55rem .8rem; border: 1px solid #c9c9d4; border-radius: 8px; background: #fff; }
+.searchbox button { font: inherit; font-weight: 600; padding: .55rem 1.2rem; border: 1px solid #4a3fbf; background: #4a3fbf; color: #fff; border-radius: 8px; cursor: pointer; }
+.card { background: #fff; border: 1px solid #e3e3ec; border-radius: 8px; padding: 1.1rem 1.3rem; margin-bottom: 1rem; }
+.gradehead { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; margin-bottom: .4rem; }
+.marketname { font-size: 1.15rem; font-weight: 700; }
+.badge { font-size: .78rem; font-weight: 700; padding: .18rem .6rem; border-radius: 999px; letter-spacing: .03em; }
+.badge.red { background: #f8d7d5; color: #b03028; }
+.badge.yellow { background: #fbeec9; color: #91660a; }
+.badge.trap { background: #fbeec9; color: #91660a; }
+.badge.white { background: #e3f1e4; color: #1d6b2c; }
+.badge.missing { background: #e7e7ec; color: #666; }
+.reason { color: #444; margin: .2rem 0 .8rem; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .3rem .6rem; border-bottom: 1px solid #f0f0f5; }
+th { font-size: .72rem; text-transform: uppercase; color: #888; letter-spacing: .04em; }
+td.num { text-align: right; }
+.meta { color: #666; font-size: .78rem; }
+.zonefoot { font-size: .78rem; color: #666; margin: .8rem 0 0; line-height: 1.6; }
+.statusline { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin: .6rem 0 1rem; }
+.statusline label { font-size: .82rem; color: #555; }
+.incrow td { font-size: .88rem; }
+.badge.open { background: #f8d7d5; color: #b03028; }
+.badge.done { background: #e7e7ec; color: #666; }
+.error { background: #fdf0ef; border: 1px solid #f8d7d5; border-radius: 8px; padding: .8rem 1rem; margin-bottom: 1rem; color: #b03028; }
+.hidden { display: none; }
+.note { font-size: .8rem; color: #666; margin-top: 2rem; line-height: 1.6; }
+a { color: #4a3fbf; }
+</style></head><body>
+<h1>Pre-trade Oracle Check</h1>
+<div class="sub">Check a HIP-3 market's oracle health <em>right now</em>, in your browser, before you place an order.
+Same grading logic as the <a href="./">risk radar</a> (imported from the same source file — no drift), computed live from Hyperliquid's public API. Read-only, zero keys, nothing leaves your browser.</div>
+
+<div class="searchbox">
+  <input id="q" list="markets" placeholder="e.g. xyz:NVDA — type to search all HIP-3 markets" autocomplete="off" spellcheck="false">
+  <datalist id="markets"></datalist>
+  <button id="go">Check</button>
+</div>
+
+<div id="error" class="error hidden"></div>
+<div id="result" class="hidden">
+  <div class="card">
+    <div class="gradehead">
+      <span class="marketname" id="m-name"></span>
+      <span class="badge" id="m-badge"></span>
+    </div>
+    <div class="reason" id="m-reason"></div>
+    <table>
+      <thead><tr><th>oracle</th><th>mark</th><th>oracle↔mark</th><th>est. OI notional</th><th>24h vol</th><th>funding (1h)</th></tr></thead>
+      <tbody><tr id="m-row"><td colspan="6" class="meta">loading…</td></tr></tbody>
+    </table>
+    <p class="zonefoot" id="m-dexnote"></p>
+  </div>
+
+  <div class="card" id="m-inccard">
+    <h2 style="font-size:1.05rem;margin:0 0 .5rem">Incident history <span class="meta">from the all-time incident ledger</span></h2>
+    <div id="m-incidents"></div>
+  </div>
+</div>
+
+<div class="statusline">
+  <span class="meta" id="stamp"></span>
+  <label><input type="checkbox" id="auto" checked> auto-refresh every 60s</label>
+</div>
+
+<div class="note">
+<p><strong>This is an observation, not advice.</strong> The grade says where open interest sits against a deviating feed <em>at this instant</em>. It cannot see the future: weekend oracle freezes, discovery-band drift, and transient wicks can all develop after you check. It is not a liquidation-loss estimate and not a trading signal.</p>
+<p><strong>Method</strong> — deviation = |oracle − mark| / mark (Hyperliquid public info API, fetched live by your browser). Grading thresholds are identical to the <a href="./">30-min radar</a>: <strong>red</strong> = dev ≥ 20bps and est. OI notional &gt; $100M; <strong>watchlist</strong> = dev ≥ 15bps, or notional &gt; $250M with dev ≥ 10bps; <strong>trapped</strong> = 24h vol &lt; $5K with OI &gt; 0. These are observational thresholds, not execution guard thresholds (the library's guard semantics are warn 100 / critical 500 bps and are separate on purpose).</p>
+<p><strong>What this page cannot see</strong> — feed staleness, discovery-band position, and the deployer's relayer internals are not exposed by the snapshot API. Deviation vs mark is the honest subset.</p>
+<p>Part of <a href="https://github.com/imokokok/hip3-oracle-guard">hip3-oracle-guard</a> · grading logic shared verbatim with the radar (<code>radar-core.mjs</code>) · read-only · zero keys · MIT.</p>
+</div>
+
+<script type="module">
+import { classify, marketKey } from './radar-core.mjs';
+
+const $ = (id) => document.getElementById(id);
+const INFO = 'https://api.hyperliquid.xyz/info';
+const REFRESH_MS = 60000;
+
+const state = { markets: [], byKey: new Map(), incidents: [], current: null, timer: null };
+
+function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function fmtUsd(v) {
+  if (!Number.isFinite(v) || v === 0) return '—';
+  if (v >= 1e9) return `$${(v / 1e9).toFixed(2)}B`;
+  if (v >= 1e6) return `$${(v / 1e6).toFixed(1)}M`;
+  if (v >= 1e3) return `$${(v / 1e3).toFixed(1)}K`;
+  return `$${v.toFixed(0)}`;
+}
+function fmtPx(v) { const n = parseFloat(v); return Number.isFinite(n) ? (n >= 1000 ? n.toLocaleString('en-US', { maximumFractionDigits: 1 }) : String(n)) : esc(v); }
+function showError(msg) { const el = $('error'); el.textContent = msg; el.classList.remove('hidden'); }
+function clearError() { $('error').classList.add('hidden'); }
+
+async function info(body) {
+  const res = await fetch(INFO, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (!res.ok) throw new Error(`info ${body.type} → HTTP ${res.status}`);
+  return res.json();
+}
+
+async function loadMarkets() {
+  const dexs = (await info({ type: 'perpDexs' })).filter(Boolean);
+  const results = await Promise.allSettled(dexs.map(async (d) => {
+    const [meta, ctxs] = await info({ type: 'metaAndAssetCtxs', dex: d.name });
+    const universe = meta?.universe ?? [];
+    const assets = [];
+    for (let i = 0; i < Math.min(ctxs?.length ?? 0, universe.length); i++) {
+      assets.push({ dex: d.name, deployer: d.deployer, oracleUpdater: d.oracleUpdater, asset: universe[i]?.name, ...ctxs[i] });
+    }
+    return assets;
+  }));
+  const failed = results.filter((r) => r.status === 'rejected').length;
+  const all = results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
+  for (const a of all) {
+    // 市场键与台账 eventKey 同源（radar-core.marketKey）：Hyperliquid 的 asset
+    // 名自带 dex 前缀，键生成逻辑不在本页复制，杜绝漂移
+    const key = marketKey(a.dex, a.asset);
+    const c = classify(a);
+    state.byKey.set(key, { ...a, grade: c.grade, devBps: c.devBps, notionalUsd: c.notionalUsd, reason: c.reason });
+    state.markets.push({ key, notionalUsd: c.notionalUsd ?? 0 });
+  }
+  state.markets.sort((a, b) => b.notionalUsd - a.notionalUsd);
+  $('markets').innerHTML = state.markets.map((m) => `<option value="${esc(m.key)}">`).join('');
+  return { total: state.byKey.size, failed };
+}
+
+async function loadIncidents() {
+  try {
+    const res = await fetch('./incidents.jsonl', { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const t = await res.text();
+    state.incidents = t.trim() ? t.trim().split('\n').map((l) => JSON.parse(l)) : [];
+  } catch {
+    state.incidents = [];
+  }
+  return state.incidents;
+}
+
+function normalizeKey(input) {
+  const s = input.trim().toUpperCase();
+  if (state.byKey.has(s)) return s;
+  // allow bare ticker (NVDA → xyz:NVDA) only when unambiguous
+  const hits = [...state.byKey.keys()].filter((k) => k.split(':')[1] === s);
+  return hits.length === 1 ? hits[0] : s;
+}
+
+function renderIncidents(key) {
+  const card = $('m-inccard');
+  const mine = state.incidents.filter((i) => i.key === key);
+  const dexWide = state.incidents.filter((i) => i.asset === '*' && key.startsWith(i.dex + ':'));
+  const show = [...mine, ...dexWide];
+  if (!show.length) {
+    card.innerHTML = `<h2 style="font-size:1.05rem;margin:0">Incident history</h2><p class="zonefoot">No recorded incidents for this market in the all-time ledger${state.incidents.length ? '' : ' (ledger unavailable — runtime fetch failed)'}.</p>`;
+    return;
+  }
+  const sorted = show.sort((a, b) => String(b.openedAt).localeCompare(String(a.openedAt)));
+  const trs = sorted.map((i) => {
+    const st = i.status === 'open' ? '<span class="badge open">OPEN</span>' : '<span class="badge done">resolved</span>';
+    const dev = i.peakDevBps != null ? `${i.peakDevBps.toFixed(1)}bps` : '—';
+    return `<tr class="incrow"><td>#${i.episode ?? 1}</td><td>${st}</td><td>${esc(i.peakGrade ?? '—')}</td><td class="num">${dev}</td><td class="num">${fmtUsd(i.peakNotionalUsd)}</td><td class="num">${esc(String(i.openedAt).replace('T', ' ').slice(0, 16))}</td><td class="num">${i.resolvedAt ? esc(String(i.resolvedAt).replace('T', ' ').slice(0, 16)) : '—'}</td></tr>`;
+  }).join('');
+  card.innerHTML = `<h2 style="font-size:1.05rem;margin:0 0 .5rem">Incident history <span class="meta">all-time ledger · peak evidence, OI-weighted</span></h2>
+  <table><thead><tr><th>ep</th><th>status</th><th>peak grade</th><th>peak dev</th><th>peak OI notional</th><th>opened (UTC)</th><th>resolved</th></tr></thead><tbody>${trs}</tbody></table>
+  <p class="zonefoot">${dexWide.length ? 'Includes a whole-DEX incident affecting this namespace. ' : ''}Resolution requires 3 consecutive quiet samples (~90 min). Full history: <a href="./incidents.jsonl">incidents.jsonl</a>.</p>`;
+}
+
+function render(key) {
+  const m = state.byKey.get(key);
+  clearError();
+  if (!m) {
+    showError(`Market "${key}" not found among ${state.byKey.size} live HIP-3 markets. Check the spelling (format: dex:asset, e.g. xyz:NVDA).`);
+    return;
+  }
+  state.current = key;
+  $('result').classList.remove('hidden');
+  $('m-name').textContent = key;
+  const badge = $('m-badge');
+  badge.textContent = m.grade.toUpperCase();
+  badge.className = `badge ${m.grade}`;
+  $('m-reason').textContent = m.reason || 'No observation-threshold breach right now.';
+  const pct = m.devBps != null ? `${(m.devBps / 100).toFixed(2)}%` : '—';
+  const bps = m.devBps != null ? `${m.devBps.toFixed(1)}bps` : '—';
+  const funding = Number.isFinite(parseFloat(m.funding)) ? parseFloat(m.funding).toFixed(6) : '—';
+  $('m-row').innerHTML = `<td class="num">${fmtPx(m.oraclePx)}</td><td class="num">${fmtPx(m.markPx)}</td><td class="num">${bps} (${pct})</td><td class="num">${fmtUsd(m.notionalUsd)}</td><td class="num">${fmtUsd(parseFloat(m.dayNtlVlm ?? '0'))}</td><td class="num">${funding}</td>`;
+  const updater = m.oracleUpdater ? `${m.oracleUpdater.slice(0, 8)}…` : 'self-operated relayers';
+  $('m-dexnote').innerHTML = `DEX <strong>${esc(m.dex)}</strong> · deployer ${esc(String(m.deployer ?? '').slice(0, 10))}… · oracle updater: ${esc(updater)}. Oracle and mark are both computed by the deployer's own relayer network — this check watches that layer, it cannot audit it.`;
+  renderIncidents(key);
+  $('stamp').textContent = `live from Hyperliquid public API · fetched ${new Date().toUTCString()}`;
+}
+
+async function refresh() {
+  try {
+    clearError();
+    const { total, failed } = await loadMarkets();
+    await loadIncidents();
+    if (failed) showError(`${failed} DEX feed(s) failed to load this round — grades below cover the ${total} markets that responded.`);
+    if (state.current) render(state.current);
+    else $('stamp').textContent = `${total} HIP-3 markets loaded · ${new Date().toUTCString()}`;
+  } catch (e) {
+    showError(`Live fetch failed: ${e.message}. The 30-min radar page still works from the last snapshot.`);
+  }
+}
+
+$('go').addEventListener('click', () => render(normalizeKey($('q').value)));
+$('q').addEventListener('change', () => render(normalizeKey($('q').value)));
+$('q').addEventListener('keydown', (e) => { if (e.key === 'Enter') render(normalizeKey($('q').value)); });
+$('auto').addEventListener('change', () => {
+  clearInterval(state.timer);
+  if ($('auto').checked) state.timer = setInterval(refresh, REFRESH_MS);
+});
+
+refresh().then(() => {
+  state.timer = setInterval(refresh, REFRESH_MS);
+  const pre = new URLSearchParams(location.search).get('market');
+  if (pre) { $('q').value = pre; render(normalizeKey(pre)); }
+});
+</script>
+</body></html>
