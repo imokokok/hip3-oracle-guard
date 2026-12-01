@@ -23,11 +23,11 @@
 ## 二、事故与罚没证据
 
 **SK Hynix 事件（2026-07-28）**：
-- 韩国 NXT 盘前一笔 1 股报价（127.2 万韩元，较收盘隐含 -28.7%）被 oracle 视为有效输入
-- xyz:SKHYNIX 永续暴跌 19%（discovery bound 封顶），**$57.4M 清算、960 个账户**
-- Hyperliquid 撇清（HIP-3 deployer 自营），Trade.xyz **自愿全额赔付全部清算损失**
-- 罚没规则：不区分恶意/无能/忠实执行糟糕设计，最高可烧 100% 质押；分档 20%（性能退化）/ 50%（短停机）/ 100%（无效状态）
-- 事发时 Trade.xyz 未发布 post-mortem，平台事后加速重审定价方式、提高自家订单簿权重
+- [Nexus Mutual 的事件报告](https://nexusmutual.io/blog/xyz-skhynix-flash-crash-on-hyperliquid-incident-report)称，NXT 盘前一股成交为 ₩1,272,000；该报告引用的前收盘价区间为 ₩1,785,000–₩1,816,000。
+- 同一报告估计 960 个多头账户被清算，平仓仓位价值约 **$57.4M**，已实现保证金损失约 **$17.3M**；仓位价值不等于损失。本项目未逐账户重算这些事件数字。
+- [Hyperliquid HIP-3 文档](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals)说明部署方负责 oracle 定义与市场运营，部署方质押可能依规则被验证者投票罚没；被罚没的质押会销毁，不会分发给用户。
+- Trade.xyz 后续[公布赔付流程](https://x.com/tradexyz/status/2083350061984170027)：合资格金额低于 10,000 USDC 的账户全额入账；超过该金额的账户先收到 9,999 USDC，余款需额外尽职调查。不能据此称所有清算损失已全额赔付。
+- 风控结论应限于可核对事实：HIP-3 文档的 50% 审查线针对跨保证金资产的 `externalPerpPx` 相对当日开始价格变化；这与 Nexus 报告中的永续盘中峰谷跌幅口径不同，不能直接比较或推断是否触发审查。
 
 ## 三、竞争格局（关键修正）
 
@@ -53,7 +53,7 @@
 4. **单一生态依赖**：这是 Hyperliquid 篮子里的第三个鸡蛋（Insight、PriorSeal 之外），需接受命运绑定
 
 ### 一票否决检验（已执行，通过）
-链上实测证明脆弱模式真实存在（弃养市场 + SK Hynix $57M 事故），不是想象中的痛点。
+链上实测证明弃养市场的喂价偏离确实存在；SK Hynix 事件是补充案例，事故金额口径与来源见上文，项目未独立逐账户重算。
 
 ## 五、MVP 边界（若开工）
 
