@@ -15,21 +15,14 @@
 //   node scripts/window-report.mjs --ledger <incidents.jsonl> --from <ISO> --to <ISO>
 // 输出 JSON（stdout）。
 
-import { readLedger } from './incident-ledger.mjs';
+import { readLedger, latestById } from './incident-ledger.mjs';
+
+// 与 incident-ledger.mjs 共享统计口径（latestById 单一实现，此处 re-export 供测试）
+export { latestById };
 
 /** serial offender 参数：窗口 7 天，阈值 5 次 red（单次是噪声，连续是喂价质量）。 */
 export const REPEAT_RED_DAYS = 7;
 export const REPEAT_RED_THRESHOLD = 5;
-
-/** 每 id 最新记录（台账 JSONL 允许同 id 追加更新行，以最后一条为准）。 */
-export function latestById(incidents) {
-  const map = new Map();
-  for (const inc of incidents ?? []) {
-    if (!inc?.id) continue;
-    map.set(inc.id, inc);
-  }
-  return [...map.values()];
-}
 
 function median(sorted) {
   if (!sorted.length) return null;

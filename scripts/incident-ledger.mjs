@@ -183,6 +183,16 @@ export function readLedger(file) {
     .filter(Boolean);
 }
 
+/** 每 id 最新记录（JSONL 允许同 id 追加更新行，以最后一条为准）。统计口径的唯一实现。 */
+export function latestById(incidents) {
+  const map = new Map();
+  for (const inc of incidents ?? []) {
+    if (!inc?.id) continue;
+    map.set(inc.id, inc);
+  }
+  return [...map.values()];
+}
+
 function main() {
   const args = process.argv.slice(2);
   // 先抽出 <flag, value> 对，剩余的才是位置参数（与 status-page.mjs 同模式）

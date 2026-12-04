@@ -14,6 +14,10 @@
 //     增长"纪律）。峰值偏离 = |oracle−mark|/mark、名义 OI 都能从单市场记录
 //     重算，这正是台账每条 peak 断言所需的全部输入。
 //   - 快照已过期（保留期窗口外）则跳过并计数，绝不编造数据。
+//   - recordSha256 的 canonical 形式 = JS JSON.stringify(record)：compact
+//     （无空白）、键序为解析后的插入序、UTF-8 原样（非 ASCII 不转义）。
+//     第三方复算：解析 JSON 后按同样规则重序列化再哈希（如 Python
+//     json.dumps(obj, separators=(',',':'), ensure_ascii=False)）。
 //
 // 用法：
 //   node scripts/evidence-archive.mjs --ledger <incidents.jsonl> \
@@ -24,7 +28,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { classify } from './radar-core.mjs';
-import { readLedger } from './incident-ledger.mjs';
+import { readLedger, latestById } from './incident-ledger.mjs';
+
+// 与 incident-ledger.mjs 共享统计口径（latestById 单一实现，此处 re-export 供测试）
+export { latestById };
 
 /** 证据固化覆盖的事件级别（市场级 red + trap）。 */
 export const EVIDENCE_GRADES = ['red', 'trap'];
@@ -32,16 +39,6 @@ export const EVIDENCE_GRADES = ['red', 'trap'];
 /** 事件 id → 证据文件名（稳定、可由台账独立重导出）。 */
 export function evidenceFileName(id) {
   return `${String(id).replace(/[^A-Za-z0-9._-]+/g, '-')}.json`;
-}
-
-/** 取每个事件 id 的最新台账记录（台账按 openedAt 排序，重复 id 追加更新行）。 */
-export function latestById(incidents) {
-  const map = new Map();
-  for (const inc of incidents ?? []) {
-    if (!inc?.id) continue;
-    map.set(inc.id, inc);
-  }
-  return [...map.values()];
 }
 
 /** 待固化的市场级 red/trap 事件（peakSnapshot 缺失的剔除——无证据不建档）。 */

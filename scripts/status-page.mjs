@@ -132,8 +132,18 @@ const incidents = incidentsFile ? readLedger(incidentsFile) : [];
 const RANK = { red: 3, yellow: 2, trap: 1, tombstone: 0 };
 const openIncidents = incidents.filter((i) => i?.status === 'open')
   .sort((a, b) => (RANK[b.peakGrade] ?? 0) - (RANK[a.peakGrade] ?? 0) || String(a.openedAt).localeCompare(String(b.openedAt)));
-const resolvedIncidents = incidents.filter((i) => i?.status === 'resolved')
-  .sort((a, b) => String(b.resolvedAt ?? '').localeCompare(String(a.resolvedAt ?? ''))).slice(0, 20);
+// resolved 展示选择（有界）：red 是编年史主线，yellow 高频轮转会把它挤出
+// "最近 20 条"视图（实测 56 条 resolved red 只剩 1 条可见）。规则 = 最近 30
+// 条 resolved red + 最近 10 条其他 resolved；JSONL 始终是全量。
+const byResolvedDesc = (a, b) => String(b.resolvedAt ?? '').localeCompare(String(a.resolvedAt ?? ''));
+const resolvedIncidents = incidents.filter((i) => i?.status === 'resolved');
+const resolvedReds = resolvedIncidents
+  .filter((i) => i.peakGrade === 'red' && i.asset !== '*')
+  .sort(byResolvedDesc).slice(0, 30);
+const resolvedOther = resolvedIncidents
+  .filter((i) => !(i.peakGrade === 'red' && i.asset !== '*'))
+  .sort(byResolvedDesc).slice(0, 10);
+const resolvedIncidentsShown = [...resolvedReds, ...resolvedOther];
 
 function fmtTs(ts) {
   return ts ? esc(String(ts).replace('T', ' ').slice(0, 16)) : '—';
@@ -159,9 +169,9 @@ function incidentRow(i) {
     : incidentName(i);
   return `<tr class="${cls}"><td>${nameHtml} <span class="meta">#${i.episode ?? 1}</span></td><td>${statusBadge}</td><td class="num">${fmtTs(i.openedAt)}</td><td class="num">${fmtTs(i.lastSeenAt)}</td><td class="num">${fmtTs(i.resolvedAt)}</td><td>${esc(i.peakGrade ?? '—')}</td><td class="num">${evidence}</td><td class="num">${fmtUsd(i.peakNotionalUsd)}</td></tr>`;
 }
-const incidentRows = [...openIncidents, ...resolvedIncidents].map(incidentRow).join('\n');
+const incidentRows = [...openIncidents, ...resolvedIncidentsShown].map(incidentRow).join('\n');
 const incidentBlock = incidents.length
-  ? `<section class="zone incidentzone"><h2>Incident ledger <span class="meta">all-time record of every market that crossed a threshold — open first, then the ${resolvedIncidents.length} most recently resolved of ${incidents.filter((i) => i?.status === 'resolved').length}; survives the 30-day snapshot purge</span></h2>
+  ? `<section class="zone incidentzone"><h2>Incident ledger <span class="meta">all-time record of every market that crossed a threshold — open first, then the ${resolvedReds.length} most recently resolved red episodes + the ${resolvedOther.length} most recent others, of ${incidents.filter((i) => i?.status === 'resolved').length} resolved in total; survives the 30-day snapshot purge</span></h2>
   <table><thead><tr><th>incident</th><th>status</th><th>opened</th><th>last seen</th><th>resolved</th><th>peak grade</th><th>peak oracle↔mark</th><th>peak est. OI notional</th></tr></thead><tbody>${incidentRows}</tbody></table>
   <p class="zonefoot">Peak deviation links to permanent archived evidence in <code>evidence/</code> when available (falls back to the raw snapshot link, which expires with the 30-day retention — the ledger itself is permanent). Full machine-readable history: <a href="./incidents.jsonl">incidents.jsonl</a> · a market re-entering after resolution opens a new episode (#n); resolution requires ${RESOLVE_SNAPSHOTS} consecutive quiet samples (~90 min), so a single API hiccup cannot split an event. <code>opened</code> = first observation by the ledger (ledger started 2026-11-28; earlier activity is not retroactively attributed).</p></section>`
   : '';
