@@ -1,0 +1,29 @@
+{
+  "id": "xyz:GBP#1",
+  "key": "xyz:GBP",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 0.8,
+  "peakNotionalUsd": 709838,
+  "peakTs": "2026-11-29T20:30:49.928Z",
+  "source": {
+    "snapshot": "snapshot-2026-11-29T20-30-49-928Z.json",
+    "sampledAt": "2026-11-29T20:30:49.928Z"
+  },
+  "record": {
+    "asset": "xyz:GBP",
+    "oraclePx": "1.3099",
+    "markPx": "1.3098",
+    "openInterest": "541944.0",
+    "dayNtlVlm": "2046.2582",
+    "funding": "0.0000092002",
+    "deviationBps": 0.7634753397464421
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.8,
+    "notionalUsd": 709838,
+    "reason": "no fresh prints (24h vol $2046) but open interest remains (541,944 units)"
+  },
+  "recordSha256": "1fc177bd6caf45df70348e8c6b938d0de55e2f358ced16bb31f8940c9f680f76"
+}

@@ -87,7 +87,8 @@ jobs:
               --history .data-branch/snapshots \
               --alarms .status/alarms.jsonl \
               --rss .status/feed.xml \
-              --incidents incidents.jsonl; then
+              --incidents incidents.jsonl \
+              --evidence .data-branch/evidence; then
             cp .status/index.html .data-branch/index.html
             cp .status/alarms.jsonl .data-branch/alarms.jsonl
             cp .status/feed.xml .data-branch/feed.xml
@@ -103,3 +104,27 @@ jobs:
           git add snapshots index.html alarms.jsonl feed.xml incidents.jsonl check.html radar-core.mjs
           git commit -m "snapshot $(date -u +%FT%TZ) [skip ci]" || echo "nothing to commit"
           git push origin HEAD:data
+
+      - name: Archive peak evidence to main (and mirror to data branch)
+        run: |
+          # 快照 30 天过期后台账 peakSnapshot 指针会断链；evidence/ 在过期前
+          # 把每条市场级 red/trap 事件的峰值记录固化到 main（幂等，只补缺）。
+          node scripts/evidence-archive.mjs --ledger incidents.jsonl \
+            --history .data-branch/snapshots --dir evidence
+          if [ -n "$(git status --porcelain evidence)" ]; then
+            git config user.name "imokokok"
+            git config user.email "145034722+imokokok@users.noreply.github.com"
+            git add evidence
+            git commit -m "evidence: archive peak snapshots $(date -u +%FT%TZ) [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            # Pages 由 data 分支构建，状态页证据链接指向 ./evidence/（永久）
+            mkdir -p .data-branch/evidence
+            if ls evidence/*.json >/dev/null 2>&1; then
+              cp evidence/*.json .data-branch/evidence/
+            fi
+            (cd .data-branch \
+              && git add evidence \
+              && git commit -m "evidence mirror $(date -u +%FT%TZ) [skip ci]" \
+              && git push origin HEAD:data) || echo "data branch evidence mirror skipped"
+          fi

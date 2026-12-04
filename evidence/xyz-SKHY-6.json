@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SKHY#6",
+  "key": "xyz:SKHY",
+  "episode": 6,
+  "peakGrade": "red",
+  "peakDevBps": 81.1,
+  "peakNotionalUsd": 153483799,
+  "peakTs": "2026-11-29T13:30:46.724Z",
+  "source": {
+    "snapshot": "snapshot-2026-11-29T13-30-46-724Z.json",
+    "sampledAt": "2026-11-29T13:30:46.724Z"
+  },
+  "record": {
+    "asset": "xyz:SKHY",
+    "oraclePx": "121.08",
+    "markPx": "122.07",
+    "openInterest": "1257342.5",
+    "dayNtlVlm": "13950462.6708999947",
+    "funding": "0.0002591516",
+    "deviationBps": 81.10100761857909
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 81.1,
+    "notionalUsd": 153483799,
+    "reason": "OI-weighted deviation anomaly: 81.1bps on $153M notional — watch closely"
+  },
+  "recordSha256": "b59345f99b6d7c7c9a03fc9c5d33e304ac8aea70f642b7a4faf46975a9671803"
+}

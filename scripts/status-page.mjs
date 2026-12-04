@@ -23,10 +23,12 @@ import {
   classify, notionalUsd, tombstoneDexs, deviationBps,
 } from './radar-core.mjs';
 import { readLedger, RESOLVE_SNAPSHOTS } from './incident-ledger.mjs';
+import { repeatOffenders, REPEAT_RED_DAYS, REPEAT_RED_THRESHOLD } from './window-report.mjs';
+import { evidenceFileName } from './evidence-archive.mjs';
 
 const args = process.argv.slice(2);
 // 先抽出 <flag, value> 对，剩余的才是位置参数——否则 flag 的值会被误当位置参数
-const flagNames = ['--history', '--alarms', '--rss', '--incidents'];
+const flagNames = ['--history', '--alarms', '--rss', '--incidents', '--evidence'];
 const flags = {};
 for (const name of flagNames) {
   const i = args.indexOf(name);
@@ -39,6 +41,7 @@ const historyDir = flags['--history'];
 const alarmsFile = flags['--alarms'];
 const rssFile = flags['--rss'];
 const incidentsFile = flags['--incidents'];
+const evidenceDir = flags['--evidence'];
 
 if (!snapFile) {
   console.error('usage: node scripts/status-page.mjs <snapshot.json> [outdir] [--history <snapshotsDir>] [--alarms <file>] [--rss <file>]');
@@ -142,7 +145,12 @@ function incidentName(i) {
 function incidentRow(i) {
   const cls = i.status === 'open' ? { red: 'crit', yellow: 'warn', trap: 'warn' }[i.peakGrade] ?? 'warn' : '';
   const peakDev = i.peakDevBps !== null && i.peakDevBps !== undefined ? `${i.peakDevBps.toFixed(1)}bps` : '—';
-  const evidence = i.peakSnapshot ? `<a href="./snapshots/${esc(i.peakSnapshot)}">${peakDev}</a>` : peakDev;
+  // 证据链接优先指向 evidence/ 固化件（永久，随 main 落盘）；快照链接仅在
+  // 固化件缺失时兜底（30 天后腐烂）。
+  const evPath = evidenceDir && i.id ? path.join(evidenceDir, evidenceFileName(i.id)) : null;
+  const evidence = evPath && fs.existsSync(evPath)
+    ? `<a href="./evidence/${esc(evidenceFileName(i.id))}" title="permanent peak evidence (survives the snapshot purge)">${peakDev}</a>`
+    : i.peakSnapshot ? `<a href="./snapshots/${esc(i.peakSnapshot)}">${peakDev}</a>` : peakDev;
   const statusBadge = i.status === 'open' ? '<span class="badge crit">OPEN</span>' : '<span class="badge done">resolved</span>';
   const isMarket = i.asset !== '*' && !(i.name ?? '').endsWith(':*');
   // 市场级事件名 → 检查页深链（实时分级 + episode 历史一页看完）；DEX 级不链接
@@ -155,7 +163,17 @@ const incidentRows = [...openIncidents, ...resolvedIncidents].map(incidentRow).j
 const incidentBlock = incidents.length
   ? `<section class="zone incidentzone"><h2>Incident ledger <span class="meta">all-time record of every market that crossed a threshold — open first, then the ${resolvedIncidents.length} most recently resolved of ${incidents.filter((i) => i?.status === 'resolved').length}; survives the 30-day snapshot purge</span></h2>
   <table><thead><tr><th>incident</th><th>status</th><th>opened</th><th>last seen</th><th>resolved</th><th>peak grade</th><th>peak oracle↔mark</th><th>peak est. OI notional</th></tr></thead><tbody>${incidentRows}</tbody></table>
-  <p class="zonefoot">Peak deviation links to the raw evidence snapshot (links expire with the 30-day snapshot retention — the ledger itself is permanent). Full machine-readable history: <a href="./incidents.jsonl">incidents.jsonl</a> · a market re-entering after resolution opens a new episode (#n); resolution requires ${RESOLVE_SNAPSHOTS} consecutive quiet samples (~90 min), so a single API hiccup cannot split an event. <code>opened</code> = first observation by the ledger (ledger started 2026-11-28; earlier activity is not retroactively attributed).</p></section>`
+  <p class="zonefoot">Peak deviation links to permanent archived evidence in <code>evidence/</code> when available (falls back to the raw snapshot link, which expires with the 30-day retention — the ledger itself is permanent). Full machine-readable history: <a href="./incidents.jsonl">incidents.jsonl</a> · a market re-entering after resolution opens a new episode (#n); resolution requires ${RESOLVE_SNAPSHOTS} consecutive quiet samples (~90 min), so a single API hiccup cannot split an event. <code>opened</code> = first observation by the ledger (ledger started 2026-11-28; earlier activity is not retroactively attributed).</p></section>`
+  : '';
+
+// —— Serial offenders（重复触发）：单次 red 是噪声，同一喂价反复触发是另一类
+// 事件（喂价质量问题）。口径与 window-report.mjs 同源：7 天窗口内 red episode
+// 计数 ≥ 阈值即上榜。空窗口（雷达早期）不渲染本区块。
+const offenders = repeatOffenders(incidents, snap.sampledAt);
+const repeatBlock = offenders.length
+  ? `<section class="zone incidentzone"><h2>Serial offenders <span class="meta">${offenders.length} market${offenders.length > 1 ? 's' : ''} with ≥ ${REPEAT_RED_THRESHOLD} red episodes in the last ${REPEAT_RED_DAYS} days — one red is noise, a repeat pattern on the same feed is a different class of event</span></h2>
+  <table><thead><tr><th>market</th><th>red episodes (${REPEAT_RED_DAYS}d)</th><th>worst peak oracle↔mark</th><th>worst peak est. OI notional</th><th>history</th></tr></thead><tbody>${offenders.map((s) => `<tr class="crit"><td><a href="./check.html?market=${encodeURIComponent(s.key)}">${esc(s.key)}</a></td><td class="num">${s.redCount}</td><td class="num">${s.worstDevBps.toFixed(1)}bps</td><td class="num">${fmtUsd(s.worstNotionalUsd)}</td><td><a href="./incidents.jsonl">ledger</a></td></tr>`).join('\n')}</tbody></table>
+  <p class="zonefoot">Counting logic lives in <code>scripts/window-report.mjs</code> (same source as the field-note window report — one definition, zero drift).</p></section>`
   : '';
 
 const tombRows = tombNames.map((name) => {
@@ -259,6 +277,7 @@ ${riskTable}
 </section>
 ${trapBlock}
 ${incidentBlock}
+${repeatBlock}
 ${tombBlock}
 ${missingBlock}
 ${whiteBlock}
