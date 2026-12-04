@@ -1,0 +1,29 @@
+{
+  "id": "para:NET#6",
+  "key": "para:NET",
+  "episode": 6,
+  "peakGrade": "trap",
+  "peakDevBps": 9.1,
+  "peakNotionalUsd": 55075,
+  "peakTs": "2026-12-02T14:30:50.244Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-02T14-30-50-244Z.json",
+    "sampledAt": "2026-12-02T14:30:50.244Z"
+  },
+  "record": {
+    "asset": "para:NET",
+    "oraclePx": "329.65",
+    "markPx": "329.95",
+    "openInterest": "166.92",
+    "dayNtlVlm": "3542.2546",
+    "funding": "0.000048994",
+    "deviationBps": 9.092286710107937
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 9.1,
+    "notionalUsd": 55075,
+    "reason": "no fresh prints (24h vol $3542) but open interest remains (166.92 units)"
+  },
+  "recordSha256": "0484c7ed64268f714da116516644edd80df58f8ba189f2f86bdfcec9a2b19eeb"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SILVER#2",
+  "key": "xyz:SILVER",
+  "episode": 2,
+  "peakGrade": "red",
+  "peakDevBps": 20,
+  "peakNotionalUsd": 138541479,
+  "peakTs": "2026-11-29T14:00:48.390Z",
+  "source": {
+    "snapshot": "snapshot-2026-11-29T14-00-48-390Z.json",
+    "sampledAt": "2026-11-29T14:00:48.390Z"
+  },
+  "record": {
+    "asset": "xyz:SILVER",
+    "oraclePx": "43.887",
+    "markPx": "43.975",
+    "openInterest": "3150460.0",
+    "dayNtlVlm": "6338911.5488600023",
+    "funding": "0.0001285094",
+    "deviationBps": 20.011370096646043
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 20,
+    "notionalUsd": 138541479,
+    "reason": "OI-weighted deviation anomaly: 20.0bps on $139M notional — watch closely"
+  },
+  "recordSha256": "72d793c537547bda61666d67571532e3cddf58e3366d276d06d5209be9aff4fc"
+}

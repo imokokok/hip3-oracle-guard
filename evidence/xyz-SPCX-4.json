@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SPCX#4",
+  "key": "xyz:SPCX",
+  "episode": 4,
+  "peakGrade": "red",
+  "peakDevBps": 24,
+  "peakNotionalUsd": 131221362,
+  "peakTs": "2026-11-30T00:00:47.482Z",
+  "source": {
+    "snapshot": "snapshot-2026-11-30T00-00-47-482Z.json",
+    "sampledAt": "2026-11-30T00:00:47.482Z"
+  },
+  "record": {
+    "asset": "xyz:SPCX",
+    "oraclePx": "133.08",
+    "markPx": "133.4",
+    "openInterest": "983668.38",
+    "dayNtlVlm": "14386623.9876000024",
+    "funding": "0.0001430912",
+    "deviationBps": 23.988005997000986
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 24,
+    "notionalUsd": 131221362,
+    "reason": "OI-weighted deviation anomaly: 24.0bps on $131M notional — watch closely"
+  },
+  "recordSha256": "4d89f10e4d0cde697fb5fd7a7c2fbb2f64f0566502ff19c0a133fa161c420bd8"
+}
