@@ -1,0 +1,29 @@
+{
+  "id": "xyz:XYZ100#7",
+  "key": "xyz:XYZ100",
+  "episode": 7,
+  "peakGrade": "red",
+  "peakDevBps": 26.3,
+  "peakNotionalUsd": 345856071,
+  "peakTs": "2026-12-05T12:30:47.066Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-05T12-30-47-066Z.json",
+    "sampledAt": "2026-12-05T12:30:47.066Z"
+  },
+  "record": {
+    "asset": "xyz:XYZ100",
+    "oraclePx": "26723.0",
+    "markPx": "26653.0",
+    "openInterest": "12976.253",
+    "dayNtlVlm": "549028396.8452005386",
+    "funding": "-0.0000372869",
+    "deviationBps": 26.26346002326192
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 26.3,
+    "notionalUsd": 345856071,
+    "reason": "OI-weighted deviation anomaly: 26.3bps on $346M notional — watch closely"
+  },
+  "recordSha256": "a655fc98321b5bf9515d19f8b78de1502b9a3af550c265a215fbfe8b0c863e21"
+}
