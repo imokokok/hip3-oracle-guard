@@ -1,0 +1,29 @@
+{
+  "id": "xyz:AAPL#3",
+  "key": "xyz:AAPL",
+  "episode": 3,
+  "peakGrade": "red",
+  "peakDevBps": 22.7,
+  "peakNotionalUsd": 101847266,
+  "peakTs": "2026-12-05T11:00:47.785Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-05T11-00-47-785Z.json",
+    "sampledAt": "2026-12-05T11:00:47.785Z"
+  },
+  "record": {
+    "asset": "xyz:AAPL",
+    "oraclePx": "346.85",
+    "markPx": "347.64",
+    "openInterest": "292967.628",
+    "dayNtlVlm": "21419150.4485699981",
+    "funding": "0.0001308254",
+    "deviationBps": 22.724657691864103
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 22.7,
+    "notionalUsd": 101847266,
+    "reason": "OI-weighted deviation anomaly: 22.7bps on $102M notional — watch closely"
+  },
+  "recordSha256": "10176aaf900b4d302615593e6d1a2e88f88dc71d9cc3b84df65e8324ec8a21c0"
+}
