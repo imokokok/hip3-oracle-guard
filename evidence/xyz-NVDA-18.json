@@ -1,0 +1,29 @@
+{
+  "id": "xyz:NVDA#18",
+  "key": "xyz:NVDA",
+  "episode": 18,
+  "peakGrade": "red",
+  "peakDevBps": 20.7,
+  "peakNotionalUsd": 282659566,
+  "peakTs": "2026-12-06T11:00:49.067Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-06T11-00-49-067Z.json",
+    "sampledAt": "2026-12-06T11:00:49.067Z"
+  },
+  "record": {
+    "asset": "xyz:NVDA",
+    "oraclePx": "134.77",
+    "markPx": "135.05",
+    "openInterest": "2092999.3800000004",
+    "dayNtlVlm": "83879470.0851998329",
+    "funding": "0.0001164431",
+    "deviationBps": 20.733061828952323
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 20.7,
+    "notionalUsd": 282659566,
+    "reason": "OI-weighted deviation anomaly: 20.7bps on $283M notional — watch closely"
+  },
+  "recordSha256": "7ce6e6720b4e0c1103d6bc3d9b5366a535980eceb627c8f88b17be9ddd2b82a8"
+}
