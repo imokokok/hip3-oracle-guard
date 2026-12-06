@@ -1,0 +1,29 @@
+{
+  "id": "xyz:GOOGL#12",
+  "key": "xyz:GOOGL",
+  "episode": 12,
+  "peakGrade": "red",
+  "peakDevBps": 27.4,
+  "peakNotionalUsd": 197541353,
+  "peakTs": "2026-12-06T13:30:48.814Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-06T13-30-48-814Z.json",
+    "sampledAt": "2026-12-06T13:30:48.814Z"
+  },
+  "record": {
+    "asset": "xyz:GOOGL",
+    "oraclePx": "283.89",
+    "markPx": "284.67",
+    "openInterest": "693931.052",
+    "dayNtlVlm": "14359609.0428500045",
+    "funding": "0.0000678029",
+    "deviationBps": 27.400147539257016
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 27.4,
+    "notionalUsd": 197541353,
+    "reason": "OI-weighted deviation anomaly: 27.4bps on $198M notional — watch closely"
+  },
+  "recordSha256": "8c79c928df9708c89775c49482b29e8db3d91f92906f7f753a1d0e59d9e59dd2"
+}
