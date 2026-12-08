@@ -1,0 +1,29 @@
+{
+  "id": "para:RDDT#34",
+  "key": "para:RDDT",
+  "episode": 34,
+  "peakGrade": "trap",
+  "peakDevBps": 1.2,
+  "peakNotionalUsd": 100286,
+  "peakTs": "2026-12-08T15:30:48.237Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-08T15-30-48-237Z.json",
+    "sampledAt": "2026-12-08T15:30:48.237Z"
+  },
+  "record": {
+    "asset": "para:RDDT",
+    "oraclePx": "95.74",
+    "markPx": "95.7513",
+    "openInterest": "1047.36",
+    "dayNtlVlm": "4784.34809",
+    "funding": "0.000015292",
+    "deviationBps": 1.1801406351669
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.2,
+    "notionalUsd": 100286,
+    "reason": "no fresh prints (24h vol $4784) but open interest remains (1,047.36 units)"
+  },
+  "recordSha256": "5897f6f56eabf33f5b201c4c4f7abecf1092f0ff6a44bc79536634fbcac8da22"
+}
