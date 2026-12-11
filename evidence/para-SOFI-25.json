@@ -1,0 +1,29 @@
+{
+  "id": "para:SOFI#25",
+  "key": "para:SOFI",
+  "episode": 25,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 95846,
+  "peakTs": "2026-12-11T21:00:49.257Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-11T21-00-49-257Z.json",
+    "sampledAt": "2026-12-11T21:00:49.257Z"
+  },
+  "record": {
+    "asset": "para:SOFI",
+    "oraclePx": "12.734",
+    "markPx": "12.734",
+    "openInterest": "7526.8",
+    "dayNtlVlm": "3533.24361",
+    "funding": "0.0000075",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 95846,
+    "reason": "no fresh prints (24h vol $3533) but open interest remains (7,526.8 units)"
+  },
+  "recordSha256": "82ce8eb5f3e80349c30337130e932490bb9877529888e5ccc502c3178ac9f1c3"
+}
