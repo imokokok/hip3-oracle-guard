@@ -1,0 +1,29 @@
+{
+  "id": "io:AMD#1",
+  "key": "io:AMD",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 5.8,
+  "peakNotionalUsd": 449,
+  "peakTs": "2026-12-11T16:00:56.073Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-11T16-00-56-073Z.json",
+    "sampledAt": "2026-12-11T16:00:56.073Z"
+  },
+  "record": {
+    "asset": "io:AMD",
+    "oraclePx": "414.66",
+    "markPx": "414.42",
+    "openInterest": "1.084",
+    "dayNtlVlm": "224.55602",
+    "funding": "0.00000625",
+    "deviationBps": 5.791226292167586
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.8,
+    "notionalUsd": 449,
+    "reason": "no fresh prints (24h vol $225) but open interest remains (1.08 units)"
+  },
+  "recordSha256": "a5cca5a6d5b2e38978f4d536ad33225be889e4fb9f0e645e35f4ebfad91622a7"
+}
