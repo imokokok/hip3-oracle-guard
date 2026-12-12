@@ -1,0 +1,29 @@
+{
+  "id": "xyz:NIFTY#32",
+  "key": "xyz:NIFTY",
+  "episode": 32,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 50456,
+  "peakTs": "2026-12-12T15:00:48.813Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-12T15-00-48-813Z.json",
+    "sampledAt": "2026-12-12T15:00:48.813Z"
+  },
+  "record": {
+    "asset": "xyz:NIFTY",
+    "oraclePx": "25896.0",
+    "markPx": "25896.0",
+    "openInterest": "1.9484",
+    "dayNtlVlm": "1507.7823",
+    "funding": "-0.0001608627",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 50456,
+    "reason": "no fresh prints (24h vol $1508) but open interest remains (1.95 units)"
+  },
+  "recordSha256": "bdbf0a7e9fc9a9fc153f473333a5bce922da3fdcb159cf6f01dfaf46cea2ff28"
+}
