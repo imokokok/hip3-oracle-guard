@@ -1,0 +1,29 @@
+{
+  "id": "io:IONQ#46",
+  "key": "io:IONQ",
+  "episode": 46,
+  "peakGrade": "trap",
+  "peakDevBps": 1,
+  "peakNotionalUsd": 248426,
+  "peakTs": "2026-12-13T20:00:50.972Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-13T20-00-50-972Z.json",
+    "sampledAt": "2026-12-13T20:00:50.972Z"
+  },
+  "record": {
+    "asset": "io:IONQ",
+    "oraclePx": "29.166",
+    "markPx": "29.169",
+    "openInterest": "8516.78",
+    "dayNtlVlm": "2999.04858",
+    "funding": "0.0000015625",
+    "deviationBps": 1.0284891494395123
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1,
+    "notionalUsd": 248426,
+    "reason": "no fresh prints (24h vol $2999) but open interest remains (8,516.78 units)"
+  },
+  "recordSha256": "f63b8d8755088e25593069ff5b6e10635f1fca722361617ff4e645817d0a83de"
+}
