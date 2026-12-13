@@ -1,0 +1,29 @@
+{
+  "id": "xyz:CAMBRICON#25",
+  "key": "xyz:CAMBRICON",
+  "episode": 25,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 8867,
+  "peakTs": "2026-12-13T14:00:48.422Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-13T14-00-48-422Z.json",
+    "sampledAt": "2026-12-13T14:00:48.422Z"
+  },
+  "record": {
+    "asset": "xyz:CAMBRICON",
+    "oraclePx": "149.33",
+    "markPx": "149.33",
+    "openInterest": "59.38",
+    "dayNtlVlm": "4506.0955",
+    "funding": "0.00000625",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 8867,
+    "reason": "no fresh prints (24h vol $4506) but open interest remains (59.38 units)"
+  },
+  "recordSha256": "a6ca409af307cb4e302b363407ea9a75cb076c52d2c88e887fc51cfb274cac3c"
+}
