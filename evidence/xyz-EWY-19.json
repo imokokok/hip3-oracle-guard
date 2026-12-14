@@ -1,0 +1,29 @@
+{
+  "id": "xyz:EWY#19",
+  "key": "xyz:EWY",
+  "episode": 19,
+  "peakGrade": "red",
+  "peakDevBps": 33.6,
+  "peakNotionalUsd": 104777498,
+  "peakTs": "2026-12-14T00:00:53.331Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-14T00-00-53-331Z.json",
+    "sampledAt": "2026-12-14T00:00:53.331Z"
+  },
+  "record": {
+    "asset": "xyz:EWY",
+    "oraclePx": "140.45",
+    "markPx": "139.98",
+    "openInterest": "748517.6300000002",
+    "dayNtlVlm": "52136657.1134700179",
+    "funding": "-0.0002622671",
+    "deviationBps": 33.57622517502492
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 33.6,
+    "notionalUsd": 104777498,
+    "reason": "OI-weighted deviation anomaly: 33.6bps on $105M notional — watch closely"
+  },
+  "recordSha256": "e7254120e44ca2a508fba3b88c253b2f8305ba92ba490a856875a59da287b710"
+}
