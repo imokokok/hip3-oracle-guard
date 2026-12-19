@@ -1,0 +1,29 @@
+{
+  "id": "xyz:ICE#42",
+  "key": "xyz:ICE",
+  "episode": 42,
+  "peakGrade": "trap",
+  "peakDevBps": 5.7,
+  "peakNotionalUsd": 31608,
+  "peakTs": "2026-12-19T15:00:52.777Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-19T15-00-52-777Z.json",
+    "sampledAt": "2026-12-19T15:00:52.777Z"
+  },
+  "record": {
+    "asset": "xyz:ICE",
+    "oraclePx": "176.4",
+    "markPx": "176.5",
+    "openInterest": "179.08",
+    "dayNtlVlm": "3845.2392",
+    "funding": "0.000107809",
+    "deviationBps": 5.665722379603077
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.7,
+    "notionalUsd": 31608,
+    "reason": "no fresh prints (24h vol $3845) but open interest remains (179.08 units)"
+  },
+  "recordSha256": "1a3eb88b3bf5c161ccf2923cfbb1e74cc5f8b5e444233b05431981f6aaddf969"
+}
