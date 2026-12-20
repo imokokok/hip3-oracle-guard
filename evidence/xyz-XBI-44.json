@@ -1,0 +1,29 @@
+{
+  "id": "xyz:XBI#44",
+  "key": "xyz:XBI",
+  "episode": 44,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 231286,
+  "peakTs": "2026-12-20T05:00:56.628Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T05-00-56-628Z.json",
+    "sampledAt": "2026-12-20T05:00:56.628Z"
+  },
+  "record": {
+    "asset": "xyz:XBI",
+    "oraclePx": "159.01",
+    "markPx": "159.01",
+    "openInterest": "1454.54",
+    "dayNtlVlm": "4981.8122",
+    "funding": "-0.0000223048",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 231286,
+    "reason": "no fresh prints (24h vol $4982) but open interest remains (1,454.54 units)"
+  },
+  "recordSha256": "2d67725a400b180628948d697e90e03c1277be8bc3b44719722c5b53a6011c19"
+}
