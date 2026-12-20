@@ -1,0 +1,29 @@
+{
+  "id": "xyz:ANT#57",
+  "key": "xyz:ANT",
+  "episode": 57,
+  "peakGrade": "red",
+  "peakDevBps": 25.7,
+  "peakNotionalUsd": 793606589,
+  "peakTs": "2026-12-20T08:30:53.862Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T08-30-53-862Z.json",
+    "sampledAt": "2026-12-20T08:30:53.862Z"
+  },
+  "record": {
+    "asset": "xyz:ANT",
+    "oraclePx": "152.22",
+    "markPx": "151.83",
+    "openInterest": "5226941.9000000004",
+    "dayNtlVlm": "90028179.612100035",
+    "funding": "-0.0001139518",
+    "deviationBps": 25.68662319699574
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 25.7,
+    "notionalUsd": 793606589,
+    "reason": "OI-weighted deviation anomaly: 25.7bps on $794M notional — watch closely"
+  },
+  "recordSha256": "891646de5436b4959dfbc73cfec9e9e1eba6e3ff471750d0d0601972c6787429"
+}
