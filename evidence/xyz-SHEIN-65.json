@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SHEIN#65",
+  "key": "xyz:SHEIN",
+  "episode": 65,
+  "peakGrade": "trap",
+  "peakDevBps": 10.5,
+  "peakNotionalUsd": 471809,
+  "peakTs": "2026-12-20T01:30:51.604Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T01-30-51-604Z.json",
+    "sampledAt": "2026-12-20T01:30:51.604Z"
+  },
+  "record": {
+    "asset": "xyz:SHEIN",
+    "oraclePx": "4.2779",
+    "markPx": "4.2824",
+    "openInterest": "110174.0",
+    "dayNtlVlm": "4818.33488",
+    "funding": "-0.0000529131",
+    "deviationBps": 10.508126284326945
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 10.5,
+    "notionalUsd": 471809,
+    "reason": "no fresh prints (24h vol $4818) but open interest remains (110,174 units)"
+  },
+  "recordSha256": "19d04c4a172b1f45950f4e737509e4252d3dc8a232ea07f33cd74b1e834a018c"
+}
