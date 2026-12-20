@@ -1,0 +1,29 @@
+{
+  "id": "xyz:LYTE#68",
+  "key": "xyz:LYTE",
+  "episode": 68,
+  "peakGrade": "trap",
+  "peakDevBps": 0.6,
+  "peakNotionalUsd": 253850,
+  "peakTs": "2026-12-20T18:30:53.794Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T18-30-53-794Z.json",
+    "sampledAt": "2026-12-20T18:30:53.794Z"
+  },
+  "record": {
+    "asset": "xyz:LYTE",
+    "oraclePx": "17.057",
+    "markPx": "17.058",
+    "openInterest": "14881.56",
+    "dayNtlVlm": "4976.73793",
+    "funding": "0.0000126287",
+    "deviationBps": 0.5862351975619781
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.6,
+    "notionalUsd": 253850,
+    "reason": "no fresh prints (24h vol $4977) but open interest remains (14,881.56 units)"
+  },
+  "recordSha256": "4cfa3337e0845d513a30581ba6e2d40b72644d779ba25f4ec1478ec08e962312"
+}
