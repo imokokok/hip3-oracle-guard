@@ -1,0 +1,29 @@
+{
+  "id": "xyz:CVX#50",
+  "key": "xyz:CVX",
+  "episode": 50,
+  "peakGrade": "trap",
+  "peakDevBps": 8.5,
+  "peakNotionalUsd": 159953,
+  "peakTs": "2026-12-20T06:30:54.599Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T06-30-54-599Z.json",
+    "sampledAt": "2026-12-20T06:30:54.599Z"
+  },
+  "record": {
+    "asset": "xyz:CVX",
+    "oraclePx": "200.61",
+    "markPx": "200.78",
+    "openInterest": "796.66",
+    "dayNtlVlm": "767.2376",
+    "funding": "0.00000625",
+    "deviationBps": 8.466978782746663
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 8.5,
+    "notionalUsd": 159953,
+    "reason": "no fresh prints (24h vol $767) but open interest remains (796.66 units)"
+  },
+  "recordSha256": "36d182523c517e41d041f917be38989bdf0d6483388ba068d3ed72bcb860c5e5"
+}
