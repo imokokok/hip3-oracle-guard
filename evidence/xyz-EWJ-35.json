@@ -1,0 +1,29 @@
+{
+  "id": "xyz:EWJ#35",
+  "key": "xyz:EWJ",
+  "episode": 35,
+  "peakGrade": "trap",
+  "peakDevBps": 1.8,
+  "peakNotionalUsd": 885334,
+  "peakTs": "2026-12-20T04:31:01.736Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T04-31-01-736Z.json",
+    "sampledAt": "2026-12-20T04:31:01.736Z"
+  },
+  "record": {
+    "asset": "xyz:EWJ",
+    "oraclePx": "88.864",
+    "markPx": "88.848",
+    "openInterest": "9964.588",
+    "dayNtlVlm": "4769.473891",
+    "funding": "-0.0000111715",
+    "deviationBps": 1.8008283810558867
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.8,
+    "notionalUsd": 885334,
+    "reason": "no fresh prints (24h vol $4769) but open interest remains (9,964.59 units)"
+  },
+  "recordSha256": "1a892c1fd0a4041423f36ee72853d22f2b5ab51abdea72b95aa2face8053a43e"
+}
