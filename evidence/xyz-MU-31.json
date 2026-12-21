@@ -1,0 +1,29 @@
+{
+  "id": "xyz:MU#31",
+  "key": "xyz:MU",
+  "episode": 31,
+  "peakGrade": "red",
+  "peakDevBps": 34.1,
+  "peakNotionalUsd": 104177532,
+  "peakTs": "2026-12-20T23:59:51.334Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T23-59-51-334Z.json",
+    "sampledAt": "2026-12-20T23:59:51.334Z"
+  },
+  "record": {
+    "asset": "xyz:MU",
+    "oraclePx": "799.69",
+    "markPx": "802.43",
+    "openInterest": "129827.564",
+    "dayNtlVlm": "13291699.373550009",
+    "funding": "0.0001385406",
+    "deviationBps": 34.14628067245611
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 34.1,
+    "notionalUsd": 104177532,
+    "reason": "OI-weighted deviation anomaly: 34.1bps on $104M notional — watch closely"
+  },
+  "recordSha256": "29d84b919628aeb4eb353d1a1717366c45743b4c345f15d57b50b153408c4325"
+}
