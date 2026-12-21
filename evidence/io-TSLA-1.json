@@ -1,0 +1,29 @@
+{
+  "id": "io:TSLA#1",
+  "key": "io:TSLA",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 0.5,
+  "peakNotionalUsd": 48,
+  "peakTs": "2026-12-21T16:30:53.412Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-21T16-30-53-412Z.json",
+    "sampledAt": "2026-12-21T16:30:53.412Z"
+  },
+  "record": {
+    "asset": "io:TSLA",
+    "oraclePx": "394.52",
+    "markPx": "394.5",
+    "openInterest": "0.122",
+    "dayNtlVlm": "4021.48488",
+    "funding": "-0.0000395554",
+    "deviationBps": 0.5069708491757113
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.5,
+    "notionalUsd": 48,
+    "reason": "no fresh prints (24h vol $4021) but open interest remains (0.12 units)"
+  },
+  "recordSha256": "976915eb95b70b7d057339a672dbb33d3a7ae1863d0503d05da2b59fcec9307c"
+}
