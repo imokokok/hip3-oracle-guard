@@ -1,0 +1,29 @@
+{
+  "id": "para:GDX#52",
+  "key": "para:GDX",
+  "episode": 52,
+  "peakGrade": "trap",
+  "peakDevBps": 6.2,
+  "peakNotionalUsd": 307679,
+  "peakTs": "2026-12-23T13:00:54.817Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-23T13-00-54-817Z.json",
+    "sampledAt": "2026-12-23T13:00:54.817Z"
+  },
+  "record": {
+    "asset": "para:GDX",
+    "oraclePx": "76.415",
+    "markPx": "76.3679",
+    "openInterest": "4028.9",
+    "dayNtlVlm": "4653.75227",
+    "funding": "-0.0000134032",
+    "deviationBps": 6.167512790059745
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 6.2,
+    "notionalUsd": 307679,
+    "reason": "no fresh prints (24h vol $4654) but open interest remains (4,028.9 units)"
+  },
+  "recordSha256": "476970e54a6efe4157d6fca75908f97f07b5ba7dfce644f8da05adaceba6d84e"
+}
