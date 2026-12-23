@@ -1,0 +1,29 @@
+{
+  "id": "xyz:AMEC#3",
+  "key": "xyz:AMEC",
+  "episode": 3,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 791,
+  "peakTs": "2026-12-23T20:30:57.411Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-23T20-30-57-411Z.json",
+    "sampledAt": "2026-12-23T20:30:57.411Z"
+  },
+  "record": {
+    "asset": "xyz:AMEC",
+    "oraclePx": "37.303",
+    "markPx": "37.303",
+    "openInterest": "21.2",
+    "dayNtlVlm": "4712.5256",
+    "funding": "0.0001851962",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 791,
+    "reason": "no fresh prints (24h vol $4713) but open interest remains (21.2 units)"
+  },
+  "recordSha256": "276e1c62414875e0869f241b77abfb243d02a8771fea3156be06da6cc96e8f8d"
+}
