@@ -1,0 +1,29 @@
+{
+  "id": "xyz:JIO#72",
+  "key": "xyz:JIO",
+  "episode": 72,
+  "peakGrade": "trap",
+  "peakDevBps": 5.5,
+  "peakNotionalUsd": 77914,
+  "peakTs": "2026-12-25T18:00:53.625Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-25T18-00-53-625Z.json",
+    "sampledAt": "2026-12-25T18:00:53.625Z"
+  },
+  "record": {
+    "asset": "xyz:JIO",
+    "oraclePx": "14.654",
+    "markPx": "14.662",
+    "openInterest": "5314.0",
+    "dayNtlVlm": "3403.576",
+    "funding": "0.0000327504",
+    "deviationBps": 5.456281544128287
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.5,
+    "notionalUsd": 77914,
+    "reason": "no fresh prints (24h vol $3404) but open interest remains (5,314 units)"
+  },
+  "recordSha256": "e5fdf93b42789dcb5cb77dddf1aec94f5121a8a1a309adc6d8456c853511fb75"
+}
