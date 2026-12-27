@@ -1,0 +1,29 @@
+{
+  "id": "xyz:AMAT#33",
+  "key": "xyz:AMAT",
+  "episode": 33,
+  "peakGrade": "trap",
+  "peakDevBps": 0.7,
+  "peakNotionalUsd": 706934,
+  "peakTs": "2026-12-27T13:00:53.324Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T13-00-53-324Z.json",
+    "sampledAt": "2026-12-27T13:00:53.324Z"
+  },
+  "record": {
+    "asset": "xyz:AMAT",
+    "oraclePx": "297.07",
+    "markPx": "297.09",
+    "openInterest": "2379.528",
+    "dayNtlVlm": "4896.19824",
+    "funding": "0.00000625",
+    "deviationBps": 0.6731966744078163
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.7,
+    "notionalUsd": 706934,
+    "reason": "no fresh prints (24h vol $4896) but open interest remains (2,379.53 units)"
+  },
+  "recordSha256": "f261b80fd0a072b69959eeb5583c808b0dc1b08480be2ba9f940a5d15536da30"
+}
