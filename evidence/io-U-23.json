@@ -1,0 +1,29 @@
+{
+  "id": "io:U#23",
+  "key": "io:U",
+  "episode": 23,
+  "peakGrade": "trap",
+  "peakDevBps": 4.3,
+  "peakNotionalUsd": 184848,
+  "peakTs": "2026-12-27T05:00:56.278Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T05-00-56-278Z.json",
+    "sampledAt": "2026-12-27T05:00:56.278Z"
+  },
+  "record": {
+    "asset": "io:U",
+    "oraclePx": "53.638",
+    "markPx": "53.615",
+    "openInterest": "3447.7",
+    "dayNtlVlm": "3755.10964",
+    "funding": "-0.0000049984",
+    "deviationBps": 4.289844260001144
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 4.3,
+    "notionalUsd": 184848,
+    "reason": "no fresh prints (24h vol $3755) but open interest remains (3,447.7 units)"
+  },
+  "recordSha256": "fb93d89b67fae099db258f7c5afac32ad0f536cbbe085291f80c90d867a3536f"
+}
