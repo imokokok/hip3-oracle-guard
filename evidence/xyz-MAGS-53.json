@@ -1,0 +1,29 @@
+{
+  "id": "xyz:MAGS#53",
+  "key": "xyz:MAGS",
+  "episode": 53,
+  "peakGrade": "trap",
+  "peakDevBps": 6.1,
+  "peakNotionalUsd": 341952,
+  "peakTs": "2026-12-27T06:00:50.789Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T06-00-50-789Z.json",
+    "sampledAt": "2026-12-27T06:00:50.789Z"
+  },
+  "record": {
+    "asset": "xyz:MAGS",
+    "oraclePx": "67.479",
+    "markPx": "67.438",
+    "openInterest": "5070.62",
+    "dayNtlVlm": "4853.59503",
+    "funding": "0.00000625",
+    "deviationBps": 6.079658352856968
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 6.1,
+    "notionalUsd": 341952,
+    "reason": "no fresh prints (24h vol $4854) but open interest remains (5,070.62 units)"
+  },
+  "recordSha256": "9c6f10b1cf3a365b3fb8c987b9db3825d409043962fc78a77d35b55ee464a735"
+}
