@@ -1,0 +1,29 @@
+{
+  "id": "xyz:EWT#74",
+  "key": "xyz:EWT",
+  "episode": 74,
+  "peakGrade": "trap",
+  "peakDevBps": 4.5,
+  "peakNotionalUsd": 473610,
+  "peakTs": "2026-12-27T00:00:53.220Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T00-00-53-220Z.json",
+    "sampledAt": "2026-12-27T00:00:53.220Z"
+  },
+  "record": {
+    "asset": "xyz:EWT",
+    "oraclePx": "75.358",
+    "markPx": "75.392",
+    "openInterest": "6281.96",
+    "dayNtlVlm": "2611.80833",
+    "funding": "0.0000192354",
+    "deviationBps": 4.5097623089972165
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 4.5,
+    "notionalUsd": 473610,
+    "reason": "no fresh prints (24h vol $2612) but open interest remains (6,281.96 units)"
+  },
+  "recordSha256": "4b66b33c607cb776df17ac90775b257c9d596814e46f625e7fda52d5ee508d9b"
+}
