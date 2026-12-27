@@ -1,0 +1,29 @@
+{
+  "id": "xyz:NOW#32",
+  "key": "xyz:NOW",
+  "episode": 32,
+  "peakGrade": "trap",
+  "peakDevBps": 0.4,
+  "peakNotionalUsd": 1402049,
+  "peakTs": "2026-12-27T17:30:54.774Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T17-30-54-774Z.json",
+    "sampledAt": "2026-12-27T17:30:54.774Z"
+  },
+  "record": {
+    "asset": "xyz:NOW",
+    "oraclePx": "79.878",
+    "markPx": "79.875",
+    "openInterest": "17553.04",
+    "dayNtlVlm": "4911.61666",
+    "funding": "-0.000008241",
+    "deviationBps": 0.3755868544601081
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.4,
+    "notionalUsd": 1402049,
+    "reason": "no fresh prints (24h vol $4912) but open interest remains (17,553.04 units)"
+  },
+  "recordSha256": "5b7e87ac82865e3e9cdb5f25b7d4fe4b1e7c5d0f87f70c8663e4fdb33f37835d"
+}

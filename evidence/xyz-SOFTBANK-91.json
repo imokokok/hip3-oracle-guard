@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SOFTBANK#91",
+  "key": "xyz:SOFTBANK",
+  "episode": 91,
+  "peakGrade": "trap",
+  "peakDevBps": 12.8,
+  "peakNotionalUsd": 1881391,
+  "peakTs": "2026-12-27T17:30:54.774Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T17-30-54-774Z.json",
+    "sampledAt": "2026-12-27T17:30:54.774Z"
+  },
+  "record": {
+    "asset": "xyz:SOFTBANK",
+    "oraclePx": "27.354",
+    "markPx": "27.389",
+    "openInterest": "68691.488",
+    "dayNtlVlm": "4765.718847",
+    "funding": "0.0000075259",
+    "deviationBps": 12.778852824126526
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 12.8,
+    "notionalUsd": 1881391,
+    "reason": "no fresh prints (24h vol $4766) but open interest remains (68,691.49 units)"
+  },
+  "recordSha256": "4f7f1c3a8beeb90b524c15154bbe25d529472dcae74ffcc64f874fa038c393f0"
+}
