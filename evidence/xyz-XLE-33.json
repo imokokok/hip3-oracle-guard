@@ -1,0 +1,29 @@
+{
+  "id": "xyz:XLE#33",
+  "key": "xyz:XLE",
+  "episode": 33,
+  "peakGrade": "trap",
+  "peakDevBps": 0.3,
+  "peakNotionalUsd": 703288,
+  "peakTs": "2026-12-27T18:30:56.505Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T18-30-56-505Z.json",
+    "sampledAt": "2026-12-27T18:30:56.505Z"
+  },
+  "record": {
+    "asset": "xyz:XLE",
+    "oraclePx": "62.249",
+    "markPx": "62.247",
+    "openInterest": "11298.34",
+    "dayNtlVlm": "4886.56336",
+    "funding": "0.00000625",
+    "deviationBps": 0.3213006249301082
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.3,
+    "notionalUsd": 703288,
+    "reason": "no fresh prints (24h vol $4887) but open interest remains (11,298.34 units)"
+  },
+  "recordSha256": "d5b8b3f5a970b9213c5716ffcd4efe2924fd8330ed61c3b39bc5ef01111f277c"
+}
