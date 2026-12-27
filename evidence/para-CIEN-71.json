@@ -1,0 +1,29 @@
+{
+  "id": "para:CIEN#71",
+  "key": "para:CIEN",
+  "episode": 71,
+  "peakGrade": "trap",
+  "peakDevBps": 8.3,
+  "peakNotionalUsd": 109117,
+  "peakTs": "2026-12-27T05:30:52.571Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T05-30-52-571Z.json",
+    "sampledAt": "2026-12-27T05:30:52.571Z"
+  },
+  "record": {
+    "asset": "para:CIEN",
+    "oraclePx": "265.2605",
+    "markPx": "265.0394",
+    "openInterest": "411.7",
+    "dayNtlVlm": "3605.9864",
+    "funding": "-0.0000164279",
+    "deviationBps": 8.342155920967922
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 8.3,
+    "notionalUsd": 109117,
+    "reason": "no fresh prints (24h vol $3606) but open interest remains (411.7 units)"
+  },
+  "recordSha256": "929509868f2e0ab189b38ee7a5943b7a3a50417e36904b0e3e1a5e157e13cf37"
+}
