@@ -1,0 +1,29 @@
+{
+  "id": "para:SMCI#55",
+  "key": "para:SMCI",
+  "episode": 55,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 274565,
+  "peakTs": "2026-12-27T04:00:54.786Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T04-00-54-786Z.json",
+    "sampledAt": "2026-12-27T04:00:54.786Z"
+  },
+  "record": {
+    "asset": "para:SMCI",
+    "oraclePx": "27.333",
+    "markPx": "27.333",
+    "openInterest": "10045.2",
+    "dayNtlVlm": "4064.49215",
+    "funding": "-0.0000635681",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 274565,
+    "reason": "no fresh prints (24h vol $4064) but open interest remains (10,045.2 units)"
+  },
+  "recordSha256": "df4985f37ba18adfc14d9da5ed0f549fa64f016f4271e7a3869b5749c08069ae"
+}
