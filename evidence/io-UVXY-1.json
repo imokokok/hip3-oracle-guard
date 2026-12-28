@@ -1,0 +1,29 @@
+{
+  "id": "io:UVXY#1",
+  "key": "io:UVXY",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 6.8,
+  "peakNotionalUsd": 360,
+  "peakTs": "2026-12-28T15:30:51.943Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-28T15-30-51-943Z.json",
+    "sampledAt": "2026-12-28T15:30:51.943Z"
+  },
+  "record": {
+    "asset": "io:UVXY",
+    "oraclePx": "16.218",
+    "markPx": "16.229",
+    "openInterest": "22.16",
+    "dayNtlVlm": "635.0036",
+    "funding": "0.0020947933",
+    "deviationBps": 6.777990017868774
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 6.8,
+    "notionalUsd": 360,
+    "reason": "no fresh prints (24h vol $635) but open interest remains (22.16 units)"
+  },
+  "recordSha256": "07d229e1d4d07ad19eb4004977d851d0549c7cc70a17f97bf1a39d69d211dcbe"
+}
