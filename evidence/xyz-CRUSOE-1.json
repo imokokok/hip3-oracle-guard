@@ -1,0 +1,29 @@
+{
+  "id": "xyz:CRUSOE#1",
+  "key": "xyz:CRUSOE",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 62,
+  "peakTs": "2026-12-29T06:01:00.266Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-29T06-01-00-266Z.json",
+    "sampledAt": "2026-12-29T06:01:00.266Z"
+  },
+  "record": {
+    "asset": "xyz:CRUSOE",
+    "oraclePx": "31.0",
+    "markPx": "31.0",
+    "openInterest": "2.0",
+    "dayNtlVlm": "27.3",
+    "funding": "0.0",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 62,
+    "reason": "no fresh prints (24h vol $27) but open interest remains (2 units)"
+  },
+  "recordSha256": "55a062f817b02fc73b149313fe158304200b3fd759aebe9026d7dff33e407c85"
+}
