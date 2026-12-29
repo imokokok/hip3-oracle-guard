@@ -1,0 +1,29 @@
+{
+  "id": "xyz:STX#44",
+  "key": "xyz:STX",
+  "episode": 44,
+  "peakGrade": "trap",
+  "peakDevBps": 2.6,
+  "peakNotionalUsd": 42118,
+  "peakTs": "2026-12-29T15:00:52.851Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-29T15-00-52-851Z.json",
+    "sampledAt": "2026-12-29T15:00:52.851Z"
+  },
+  "record": {
+    "asset": "xyz:STX",
+    "oraclePx": "606.21",
+    "markPx": "606.37",
+    "openInterest": "69.46",
+    "dayNtlVlm": "3300.5238",
+    "funding": "-0.0000132137",
+    "deviationBps": 2.6386529676594845
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 2.6,
+    "notionalUsd": 42118,
+    "reason": "no fresh prints (24h vol $3301) but open interest remains (69.46 units)"
+  },
+  "recordSha256": "c7b68db12556c2fac18313095334b9037a9562f34e59bd02f985afd3d1d3563a"
+}
