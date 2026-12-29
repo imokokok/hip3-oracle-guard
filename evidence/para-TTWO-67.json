@@ -1,0 +1,29 @@
+{
+  "id": "para:TTWO#67",
+  "key": "para:TTWO",
+  "episode": 67,
+  "peakGrade": "trap",
+  "peakDevBps": 3.1,
+  "peakNotionalUsd": 274159,
+  "peakTs": "2026-12-29T15:30:54.015Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-29T15-30-54-015Z.json",
+    "sampledAt": "2026-12-29T15:30:54.015Z"
+  },
+  "record": {
+    "asset": "para:TTWO",
+    "oraclePx": "208.815",
+    "markPx": "208.8799",
+    "openInterest": "1312.52",
+    "dayNtlVlm": "3797.0583",
+    "funding": "0.0000075",
+    "deviationBps": 3.107048595867501
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 3.1,
+    "notionalUsd": 274159,
+    "reason": "no fresh prints (24h vol $3797) but open interest remains (1,312.52 units)"
+  },
+  "recordSha256": "6928da7376402025de274a2248d14c8b7f1aa17bee0a7732e531a2c91d70671a"
+}
