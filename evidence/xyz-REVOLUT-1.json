@@ -1,0 +1,29 @@
+{
+  "id": "xyz:REVOLUT#1",
+  "key": "xyz:REVOLUT",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 43,
+  "peakTs": "2026-12-29T05:30:54.059Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-29T05-30-54-059Z.json",
+    "sampledAt": "2026-12-29T05:30:54.059Z"
+  },
+  "record": {
+    "asset": "xyz:REVOLUT",
+    "oraclePx": "165.0",
+    "markPx": "165.0",
+    "openInterest": "0.26",
+    "dayNtlVlm": "21.45",
+    "funding": "0.0",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 43,
+    "reason": "no fresh prints (24h vol $21) but open interest remains (0.26 units)"
+  },
+  "recordSha256": "e263eb8d367a37b3062d33cd7bda772eab50b772e67956dd2a694aca466a55a9"
+}
