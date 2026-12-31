@@ -1,0 +1,29 @@
+{
+  "id": "xyz:IBIDEN#21",
+  "key": "xyz:IBIDEN",
+  "episode": 21,
+  "peakGrade": "trap",
+  "peakDevBps": 12.8,
+  "peakNotionalUsd": 14404,
+  "peakTs": "2026-12-31T04:31:08.975Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-31T04-31-08-975Z.json",
+    "sampledAt": "2026-12-31T04:31:08.975Z"
+  },
+  "record": {
+    "asset": "xyz:IBIDEN",
+    "oraclePx": "34.496",
+    "markPx": "34.452",
+    "openInterest": "418.1",
+    "dayNtlVlm": "2045.01391",
+    "funding": "0.0002571156",
+    "deviationBps": 12.771392081738082
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 12.8,
+    "notionalUsd": 14404,
+    "reason": "no fresh prints (24h vol $2045) but open interest remains (418.1 units)"
+  },
+  "recordSha256": "e9e5f3f2377b4b677d28b5400a78d320775149f4aa7cee280b6854125e28e57a"
+}
