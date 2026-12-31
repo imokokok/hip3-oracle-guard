@@ -1,0 +1,29 @@
+{
+  "id": "io:TCNT#44",
+  "key": "io:TCNT",
+  "episode": 44,
+  "peakGrade": "trap",
+  "peakDevBps": 3.8,
+  "peakNotionalUsd": 75664,
+  "peakTs": "2026-12-31T12:31:05.706Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-31T12-31-05-706Z.json",
+    "sampledAt": "2026-12-31T12:31:05.706Z"
+  },
+  "record": {
+    "asset": "io:TCNT",
+    "oraclePx": "44.506",
+    "markPx": "44.523",
+    "openInterest": "1699.434",
+    "dayNtlVlm": "4528.339518",
+    "funding": "-0.0000003209",
+    "deviationBps": 3.8182512409323293
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 3.8,
+    "notionalUsd": 75664,
+    "reason": "no fresh prints (24h vol $4528) but open interest remains (1,699.43 units)"
+  },
+  "recordSha256": "63d120d90883165cae82f020089a09c2106a57aa6529303d4053eaeb561f3ae1"
+}
