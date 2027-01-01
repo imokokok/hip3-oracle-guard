@@ -1,0 +1,29 @@
+{
+  "id": "xyz:EBAY#72",
+  "key": "xyz:EBAY",
+  "episode": 72,
+  "peakGrade": "trap",
+  "peakDevBps": 1.9,
+  "peakNotionalUsd": 161500,
+  "peakTs": "2027-01-01T22:00:48.094Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-01T22-00-48-094Z.json",
+    "sampledAt": "2027-01-01T22:00:48.094Z"
+  },
+  "record": {
+    "asset": "xyz:EBAY",
+    "oraclePx": "95.45",
+    "markPx": "95.432",
+    "openInterest": "1692.3",
+    "dayNtlVlm": "1874.175",
+    "funding": "-0.000006836",
+    "deviationBps": 1.8861597786906574
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.9,
+    "notionalUsd": 161500,
+    "reason": "no fresh prints (24h vol $1874) but open interest remains (1,692.3 units)"
+  },
+  "recordSha256": "2c4deb5cd859340383e66aaf5d8d6a13834dcf5f375e6aa63cc4451c1fdc5477"
+}
