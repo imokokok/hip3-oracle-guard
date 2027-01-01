@@ -1,0 +1,29 @@
+{
+  "id": "para:TER#19",
+  "key": "para:TER",
+  "episode": 19,
+  "peakGrade": "trap",
+  "peakDevBps": 1.6,
+  "peakNotionalUsd": 107629,
+  "peakTs": "2026-12-03T16:00:54.560Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-03T16-00-54-560Z.json",
+    "sampledAt": "2026-12-03T16:00:54.560Z"
+  },
+  "record": {
+    "asset": "para:TER",
+    "oraclePx": "255.86",
+    "markPx": "255.82",
+    "openInterest": "420.72",
+    "dayNtlVlm": "4709.9705",
+    "funding": "0.0000075",
+    "deviationBps": 1.5635994058330258
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.6,
+    "notionalUsd": 107629,
+    "reason": "no fresh prints (24h vol $4710) but open interest remains (420.72 units)"
+  },
+  "recordSha256": "85009581baeac83cc3437d262464f5cce31c6dcb7b5fd12f47b2c989018640a9"
+}

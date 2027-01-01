@@ -1,0 +1,29 @@
+{
+  "id": "xyz:HO#47",
+  "key": "xyz:HO",
+  "episode": 47,
+  "peakGrade": "trap",
+  "peakDevBps": 5.6,
+  "peakNotionalUsd": 34431,
+  "peakTs": "2026-12-13T17:30:48.410Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-13T17-30-48-410Z.json",
+    "sampledAt": "2026-12-13T17:30:48.410Z"
+  },
+  "record": {
+    "asset": "xyz:HO",
+    "oraclePx": "3.1922",
+    "markPx": "3.194",
+    "openInterest": "10780.0",
+    "dayNtlVlm": "3673.9126",
+    "funding": "-0.000184241",
+    "deviationBps": 5.635566687538516
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.6,
+    "notionalUsd": 34431,
+    "reason": "no fresh prints (24h vol $3674) but open interest remains (10,780 units)"
+  },
+  "recordSha256": "4c61dbefd58037aad20bd397172f4047d25b8544bf81dd9cf4eec95647e57a58"
+}

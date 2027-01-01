@@ -1,0 +1,29 @@
+{
+  "id": "xyz:LRCX#45",
+  "key": "xyz:LRCX",
+  "episode": 45,
+  "peakGrade": "trap",
+  "peakDevBps": 5.1,
+  "peakNotionalUsd": 371165,
+  "peakTs": "2026-12-27T01:00:55.474Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T01-00-55-474Z.json",
+    "sampledAt": "2026-12-27T01:00:55.474Z"
+  },
+  "record": {
+    "asset": "xyz:LRCX",
+    "oraclePx": "178.05",
+    "markPx": "178.14",
+    "openInterest": "2083.56",
+    "dayNtlVlm": "2130.5218",
+    "funding": "-0.0000011443",
+    "deviationBps": 5.052206130008701
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.1,
+    "notionalUsd": 371165,
+    "reason": "no fresh prints (24h vol $2131) but open interest remains (2,083.56 units)"
+  },
+  "recordSha256": "41077686a1ebc62ca76925b2179815b49b13e236da2bc63fa775b6035487f75e"
+}

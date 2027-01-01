@@ -1,0 +1,29 @@
+{
+  "id": "xyz:BX#63",
+  "key": "xyz:BX",
+  "episode": 63,
+  "peakGrade": "trap",
+  "peakDevBps": 7,
+  "peakNotionalUsd": 296383,
+  "peakTs": "2026-12-20T12:56:37.869Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T12-56-37-869Z.json",
+    "sampledAt": "2026-12-20T12:56:37.869Z"
+  },
+  "record": {
+    "asset": "xyz:BX",
+    "oraclePx": "113.73",
+    "markPx": "113.65",
+    "openInterest": "2607.86",
+    "dayNtlVlm": "4870.6463",
+    "funding": "0.00000625",
+    "deviationBps": 7.039155301363685
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 7,
+    "notionalUsd": 296383,
+    "reason": "no fresh prints (24h vol $4871) but open interest remains (2,607.86 units)"
+  },
+  "recordSha256": "14053607d171e910516f347922f1bdf506c0499c20c9a8348ba6a3367ae68cff"
+}

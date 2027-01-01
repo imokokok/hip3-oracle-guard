@@ -1,0 +1,29 @@
+{
+  "id": "xyz:RELIANCE#12",
+  "key": "xyz:RELIANCE",
+  "episode": 12,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 7000,
+  "peakTs": "2026-12-19T20:31:02.584Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-19T20-31-02-584Z.json",
+    "sampledAt": "2026-12-19T20:31:02.584Z"
+  },
+  "record": {
+    "asset": "xyz:RELIANCE",
+    "oraclePx": "13.529",
+    "markPx": "13.529",
+    "openInterest": "517.4",
+    "dayNtlVlm": "3030.4636",
+    "funding": "0.0004818536",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 7000,
+    "reason": "no fresh prints (24h vol $3030) but open interest remains (517.4 units)"
+  },
+  "recordSha256": "317f21ba23792cbdd1b073ce5246875eb8f5055dbb11fc82ad2588e660d689a7"
+}

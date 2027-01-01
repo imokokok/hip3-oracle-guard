@@ -1,0 +1,29 @@
+{
+  "id": "para:CIFR#81",
+  "key": "para:CIFR",
+  "episode": 81,
+  "peakGrade": "trap",
+  "peakDevBps": 0.9,
+  "peakNotionalUsd": 86104,
+  "peakTs": "2026-12-25T19:00:53.902Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-25T19-00-53-902Z.json",
+    "sampledAt": "2026-12-25T19:00:53.902Z"
+  },
+  "record": {
+    "asset": "para:CIFR",
+    "oraclePx": "6.8013",
+    "markPx": "6.8007",
+    "openInterest": "12661.08",
+    "dayNtlVlm": "3592.188043",
+    "funding": "0.0000196043",
+    "deviationBps": 0.8822621200764305
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.9,
+    "notionalUsd": 86104,
+    "reason": "no fresh prints (24h vol $3592) but open interest remains (12,661.08 units)"
+  },
+  "recordSha256": "1a94eb1be94fa5c40611756d985f9f18ce3c9bae3f434bc610f697eb70ba8fa8"
+}

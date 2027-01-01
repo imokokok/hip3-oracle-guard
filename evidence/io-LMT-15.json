@@ -1,0 +1,29 @@
+{
+  "id": "io:LMT#15",
+  "key": "io:LMT",
+  "episode": 15,
+  "peakGrade": "trap",
+  "peakDevBps": 1.4,
+  "peakNotionalUsd": 46692,
+  "peakTs": "2026-12-31T15:00:48.548Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-31T15-00-48-548Z.json",
+    "sampledAt": "2026-12-31T15:00:48.548Z"
+  },
+  "record": {
+    "asset": "io:LMT",
+    "oraclePx": "631.24",
+    "markPx": "631.33",
+    "openInterest": "73.958",
+    "dayNtlVlm": "691.04645",
+    "funding": "0.00000625",
+    "deviationBps": 1.4255619089862959
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.4,
+    "notionalUsd": 46692,
+    "reason": "no fresh prints (24h vol $691) but open interest remains (73.96 units)"
+  },
+  "recordSha256": "6098f415eba52022a23bf65e9c702c999f90ba21e41654e6bed51a23cb55718f"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "xyz:DKNG#1",
+  "key": "xyz:DKNG",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 5.6,
+  "peakNotionalUsd": 178938,
+  "peakTs": "2026-11-28T23:30:48.179Z",
+  "source": {
+    "snapshot": "snapshot-2026-11-28T23-30-48-179Z.json",
+    "sampledAt": "2026-11-28T23:30:48.179Z"
+  },
+  "record": {
+    "asset": "xyz:DKNG",
+    "oraclePx": "17.829",
+    "markPx": "17.819",
+    "openInterest": "10041.96",
+    "dayNtlVlm": "4948.75686",
+    "funding": "-0.0000298347",
+    "deviationBps": 5.611987204670052
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.6,
+    "notionalUsd": 178938,
+    "reason": "no fresh prints (24h vol $4949) but open interest remains (10,041.96 units)"
+  },
+  "recordSha256": "e810866a252389b4d9c48a37f17de73cb4b95086b0277a497a3c2937ae866019"
+}

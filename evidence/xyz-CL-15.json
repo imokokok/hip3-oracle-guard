@@ -1,0 +1,29 @@
+{
+  "id": "xyz:CL#15",
+  "key": "xyz:CL",
+  "episode": 15,
+  "peakGrade": "red",
+  "peakDevBps": 20.2,
+  "peakNotionalUsd": 122365610,
+  "peakTs": "2026-12-31T23:30:51.716Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-31T23-30-51-716Z.json",
+    "sampledAt": "2026-12-31T23:30:51.716Z"
+  },
+  "record": {
+    "asset": "xyz:CL",
+    "oraclePx": "80.904",
+    "markPx": "81.068",
+    "openInterest": "1509419.3740000001",
+    "dayNtlVlm": "101009445.3646650314",
+    "funding": "0.0001721919",
+    "deviationBps": 20.229930428776022
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 20.2,
+    "notionalUsd": 122365610,
+    "reason": "OI-weighted deviation anomaly: 20.2bps on $122M notional — watch closely"
+  },
+  "recordSha256": "5f71e1461e4aa0f02c3cd6fd0917d43e05218fec7265da3e4434a2adec04f132"
+}

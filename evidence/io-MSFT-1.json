@@ -1,0 +1,29 @@
+{
+  "id": "io:MSFT#1",
+  "key": "io:MSFT",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 978,
+  "peakTs": "2026-12-18T18:00:51.929Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-18T18-00-51-929Z.json",
+    "sampledAt": "2026-12-18T18:00:51.929Z"
+  },
+  "record": {
+    "asset": "io:MSFT",
+    "oraclePx": "448.45",
+    "markPx": "448.45",
+    "openInterest": "2.18",
+    "dayNtlVlm": "489.083",
+    "funding": "0.00000625",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 978,
+    "reason": "no fresh prints (24h vol $489) but open interest remains (2.18 units)"
+  },
+  "recordSha256": "2e210f4129c2621b8bf16294657d982d1fc1ab4884af8c6b3eb635ebb19f6fee"
+}

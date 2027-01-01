@@ -1,0 +1,29 @@
+{
+  "id": "xyz:ZM#73",
+  "key": "xyz:ZM",
+  "episode": 73,
+  "peakGrade": "trap",
+  "peakDevBps": 5.7,
+  "peakNotionalUsd": 231978,
+  "peakTs": "2026-12-26T08:00:57.645Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-26T08-00-57-645Z.json",
+    "sampledAt": "2026-12-26T08:00:57.645Z"
+  },
+  "record": {
+    "asset": "xyz:ZM",
+    "oraclePx": "88.163",
+    "markPx": "88.113",
+    "openInterest": "2632.734",
+    "dayNtlVlm": "2428.308249",
+    "funding": "-0.0000213037",
+    "deviationBps": 5.674531567418787
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.7,
+    "notionalUsd": 231978,
+    "reason": "no fresh prints (24h vol $2428) but open interest remains (2,632.73 units)"
+  },
+  "recordSha256": "7e850efe3d917bc966fe091a06b906956c8599790df60367673b8dc3193da329"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "xyz:RIVN#2",
+  "key": "xyz:RIVN",
+  "episode": 2,
+  "peakGrade": "trap",
+  "peakDevBps": 1.6,
+  "peakNotionalUsd": 956538,
+  "peakTs": "2026-11-29T18:30:47.946Z",
+  "source": {
+    "snapshot": "snapshot-2026-11-29T18-30-47-946Z.json",
+    "sampledAt": "2026-11-29T18:30:47.946Z"
+  },
+  "record": {
+    "asset": "xyz:RIVN",
+    "oraclePx": "12.257",
+    "markPx": "12.259",
+    "openInterest": "78027.44",
+    "dayNtlVlm": "4939.25836",
+    "funding": "0.0000495173",
+    "deviationBps": 1.631454441635262
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.6,
+    "notionalUsd": 956538,
+    "reason": "no fresh prints (24h vol $4939) but open interest remains (78,027.44 units)"
+  },
+  "recordSha256": "b9b856b8cd7ec01e4745eccdda216c90ec5fc8cbe18cfb666a1641e6819d1542"
+}

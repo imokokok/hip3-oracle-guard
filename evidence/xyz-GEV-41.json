@@ -1,0 +1,29 @@
+{
+  "id": "xyz:GEV#41",
+  "key": "xyz:GEV",
+  "episode": 41,
+  "peakGrade": "trap",
+  "peakDevBps": 1.2,
+  "peakNotionalUsd": 458359,
+  "peakTs": "2026-12-13T08:30:50.155Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-13T08-30-50-155Z.json",
+    "sampledAt": "2026-12-13T08:30:50.155Z"
+  },
+  "record": {
+    "asset": "xyz:GEV",
+    "oraclePx": "691.76",
+    "markPx": "691.84",
+    "openInterest": "662.522",
+    "dayNtlVlm": "4072.95224",
+    "funding": "0.0000285683",
+    "deviationBps": 1.1563367252549857
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.2,
+    "notionalUsd": 458359,
+    "reason": "no fresh prints (24h vol $4073) but open interest remains (662.52 units)"
+  },
+  "recordSha256": "eabd4ec65d0a9382fb62b1b9a227ce4e522e17b5fabe87ca19a8b0d1112ab59e"
+}

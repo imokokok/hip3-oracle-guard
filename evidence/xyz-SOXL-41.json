@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SOXL#41",
+  "key": "xyz:SOXL",
+  "episode": 41,
+  "peakGrade": "red",
+  "peakDevBps": 30.7,
+  "peakNotionalUsd": 100865223,
+  "peakTs": "2026-12-20T17:01:06.445Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-20T17-01-06-445Z.json",
+    "sampledAt": "2026-12-20T17:01:06.445Z"
+  },
+  "record": {
+    "asset": "xyz:SOXL",
+    "oraclePx": "44.135",
+    "markPx": "44.0",
+    "openInterest": "2292391.4400000004",
+    "dayNtlVlm": "11348807.0139100011",
+    "funding": "-0.0001763388",
+    "deviationBps": 30.68181818181773
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 30.7,
+    "notionalUsd": 100865223,
+    "reason": "OI-weighted deviation anomaly: 30.7bps on $101M notional — watch closely"
+  },
+  "recordSha256": "a8eae1c27bec5bec6a64aff5ca4f734d0c0bd4820a8f856b7c4a0a2b93d83344"
+}

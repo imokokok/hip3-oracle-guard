@@ -1,0 +1,29 @@
+{
+  "id": "xyz:ACN#23",
+  "key": "xyz:ACN",
+  "episode": 23,
+  "peakGrade": "trap",
+  "peakDevBps": 9.4,
+  "peakNotionalUsd": 14207,
+  "peakTs": "2026-12-19T11:00:51.845Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-19T11-00-51-845Z.json",
+    "sampledAt": "2026-12-19T11:00:51.845Z"
+  },
+  "record": {
+    "asset": "xyz:ACN",
+    "oraclePx": "222.33",
+    "markPx": "222.54",
+    "openInterest": "63.84",
+    "dayNtlVlm": "4498.7068",
+    "funding": "0.0000285614",
+    "deviationBps": 9.436505796709785
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 9.4,
+    "notionalUsd": 14207,
+    "reason": "no fresh prints (24h vol $4499) but open interest remains (63.84 units)"
+  },
+  "recordSha256": "ab682e966249cd967c7e69065049ef3334aa96bd8fbb97f65102ca8501fc777e"
+}

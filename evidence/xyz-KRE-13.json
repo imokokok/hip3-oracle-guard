@@ -1,0 +1,29 @@
+{
+  "id": "xyz:KRE#13",
+  "key": "xyz:KRE",
+  "episode": 13,
+  "peakGrade": "trap",
+  "peakDevBps": 4.4,
+  "peakNotionalUsd": 560611,
+  "peakTs": "2026-12-19T22:30:51.702Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-19T22-30-51-702Z.json",
+    "sampledAt": "2026-12-19T22:30:51.702Z"
+  },
+  "record": {
+    "asset": "xyz:KRE",
+    "oraclePx": "61.359",
+    "markPx": "61.332",
+    "openInterest": "9140.6",
+    "dayNtlVlm": "4744.2167",
+    "funding": "-0.0000452392",
+    "deviationBps": 4.402269614557005
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 4.4,
+    "notionalUsd": 560611,
+    "reason": "no fresh prints (24h vol $4744) but open interest remains (9,140.6 units)"
+  },
+  "recordSha256": "2f0820ba0e6bc55988f77908896146f612ad3976f5d7e55caa00076c547dc8eb"
+}

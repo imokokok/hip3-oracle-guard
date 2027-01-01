@@ -1,0 +1,29 @@
+{
+  "id": "xyz:U#19",
+  "key": "xyz:U",
+  "episode": 19,
+  "peakGrade": "trap",
+  "peakDevBps": 0.6,
+  "peakNotionalUsd": 256817,
+  "peakTs": "2026-12-27T11:00:52.815Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T11-00-52-815Z.json",
+    "sampledAt": "2026-12-27T11:00:52.815Z"
+  },
+  "record": {
+    "asset": "xyz:U",
+    "oraclePx": "53.554",
+    "markPx": "53.557",
+    "openInterest": "4795.2",
+    "dayNtlVlm": "2416.6069",
+    "funding": "0.0000876979",
+    "deviationBps": 0.5601508673002807
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.6,
+    "notionalUsd": 256817,
+    "reason": "no fresh prints (24h vol $2417) but open interest remains (4,795.2 units)"
+  },
+  "recordSha256": "4970ffc2eff671e4d90109a61f2c67126e5d721b6497abae06b56266e1ba13f3"
+}

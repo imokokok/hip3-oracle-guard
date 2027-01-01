@@ -1,0 +1,29 @@
+{
+  "id": "io:INTC#17",
+  "key": "io:INTC",
+  "episode": 17,
+  "peakGrade": "trap",
+  "peakDevBps": 1.4,
+  "peakNotionalUsd": 108370,
+  "peakTs": "2026-12-26T13:30:52.399Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-26T13-30-52-399Z.json",
+    "sampledAt": "2026-12-26T13:30:52.399Z"
+  },
+  "record": {
+    "asset": "io:INTC",
+    "oraclePx": "56.588",
+    "markPx": "56.58",
+    "openInterest": "1915.34",
+    "dayNtlVlm": "2089.2422",
+    "funding": "-0.000000819",
+    "deviationBps": 1.4139271827505606
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.4,
+    "notionalUsd": 108370,
+    "reason": "no fresh prints (24h vol $2089) but open interest remains (1,915.34 units)"
+  },
+  "recordSha256": "ea028b7f0005b33ab854ccacab76d2f01bf57d3c931b6b61cdbfdb31e8f4f605"
+}

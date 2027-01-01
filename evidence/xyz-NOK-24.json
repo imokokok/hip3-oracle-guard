@@ -1,0 +1,29 @@
+{
+  "id": "xyz:NOK#24",
+  "key": "xyz:NOK",
+  "episode": 24,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 869086,
+  "peakTs": "2026-12-12T21:00:48.515Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-12T21-00-48-515Z.json",
+    "sampledAt": "2026-12-12T21:00:48.515Z"
+  },
+  "record": {
+    "asset": "xyz:NOK",
+    "oraclePx": "7.4914",
+    "markPx": "7.4914",
+    "openInterest": "116011.22",
+    "dayNtlVlm": "3292.323134",
+    "funding": "-0.0000073216",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 869086,
+    "reason": "no fresh prints (24h vol $3292) but open interest remains (116,011.22 units)"
+  },
+  "recordSha256": "ecffc53203b6287a8c9adc9616251b9faa529dffb9d50318c4b06265d25435bc"
+}

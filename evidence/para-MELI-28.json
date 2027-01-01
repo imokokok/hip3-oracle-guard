@@ -1,0 +1,29 @@
+{
+  "id": "para:MELI#28",
+  "key": "para:MELI",
+  "episode": 28,
+  "peakGrade": "trap",
+  "peakDevBps": 0.7,
+  "peakNotionalUsd": 35181,
+  "peakTs": "2026-12-11T22:30:51.449Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-11T22-30-51-449Z.json",
+    "sampledAt": "2026-12-11T22:30:51.449Z"
+  },
+  "record": {
+    "asset": "para:MELI",
+    "oraclePx": "1460.5",
+    "markPx": "1460.396",
+    "openInterest": "24.09",
+    "dayNtlVlm": "4572.4593",
+    "funding": "0.0000368645",
+    "deviationBps": 0.7121356125327777
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.7,
+    "notionalUsd": 35181,
+    "reason": "no fresh prints (24h vol $4572) but open interest remains (24.09 units)"
+  },
+  "recordSha256": "937b031fe1824089752259b863d93d5fa2ef59e6aa72cb68b5938400f7adb064"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SNOW#50",
+  "key": "xyz:SNOW",
+  "episode": 50,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 68186,
+  "peakTs": "2026-12-24T15:00:54.090Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-24T15-00-54-090Z.json",
+    "sampledAt": "2026-12-24T15:00:54.090Z"
+  },
+  "record": {
+    "asset": "xyz:SNOW",
+    "oraclePx": "295.38",
+    "markPx": "295.38",
+    "openInterest": "230.84",
+    "dayNtlVlm": "2618.0167",
+    "funding": "0.000002956",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 68186,
+    "reason": "no fresh prints (24h vol $2618) but open interest remains (230.84 units)"
+  },
+  "recordSha256": "6fe9cf8f252aa3f4d6adb5a826700fc6e1132e20865cc0e1b29d038b1dc4f84a"
+}

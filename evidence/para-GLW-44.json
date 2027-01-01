@@ -1,0 +1,29 @@
+{
+  "id": "para:GLW#44",
+  "key": "para:GLW",
+  "episode": 44,
+  "peakGrade": "trap",
+  "peakDevBps": 0.9,
+  "peakNotionalUsd": 148289,
+  "peakTs": "2026-12-23T05:01:10.798Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-23T05-01-10-798Z.json",
+    "sampledAt": "2026-12-23T05:01:10.798Z"
+  },
+  "record": {
+    "asset": "para:GLW",
+    "oraclePx": "106.27",
+    "markPx": "106.2607",
+    "openInterest": "1395.52",
+    "dayNtlVlm": "4847.1762",
+    "funding": "-0.0000581819",
+    "deviationBps": 0.8752059792563092
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.9,
+    "notionalUsd": 148289,
+    "reason": "no fresh prints (24h vol $4847) but open interest remains (1,395.52 units)"
+  },
+  "recordSha256": "d0955c6ada18e79f093fc704bc64efbbc66d3589f849fed43217400a5dd7331b"
+}

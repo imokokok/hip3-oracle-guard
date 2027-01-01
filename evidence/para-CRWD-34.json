@@ -1,0 +1,29 @@
+{
+  "id": "para:CRWD#34",
+  "key": "para:CRWD",
+  "episode": 34,
+  "peakGrade": "trap",
+  "peakDevBps": 11.1,
+  "peakNotionalUsd": 42960,
+  "peakTs": "2026-12-25T00:00:53.427Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-25T00-00-53-427Z.json",
+    "sampledAt": "2026-12-25T00:00:53.427Z"
+  },
+  "record": {
+    "asset": "para:CRWD",
+    "oraclePx": "259.57",
+    "markPx": "259.8587",
+    "openInterest": "165.32",
+    "dayNtlVlm": "2661.2112",
+    "funding": "0.0000075",
+    "deviationBps": 11.10988394846914
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 11.1,
+    "notionalUsd": 42960,
+    "reason": "no fresh prints (24h vol $2661) but open interest remains (165.32 units)"
+  },
+  "recordSha256": "af483127b4d2e96ebe927951168f23865f0fcbd2879318f6d1ee9ab8c03eedaa"
+}

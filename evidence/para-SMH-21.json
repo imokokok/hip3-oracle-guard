@@ -1,0 +1,29 @@
+{
+  "id": "para:SMH#21",
+  "key": "para:SMH",
+  "episode": 21,
+  "peakGrade": "trap",
+  "peakDevBps": 5.1,
+  "peakNotionalUsd": 73779,
+  "peakTs": "2026-12-08T01:30:47.767Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-08T01-30-47-767Z.json",
+    "sampledAt": "2026-12-08T01:30:47.767Z"
+  },
+  "record": {
+    "asset": "para:SMH",
+    "oraclePx": "423.566",
+    "markPx": "423.35",
+    "openInterest": "174.274",
+    "dayNtlVlm": "1356.8428",
+    "funding": "-0.0000177982",
+    "deviationBps": 5.102161332229866
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.1,
+    "notionalUsd": 73779,
+    "reason": "no fresh prints (24h vol $1357) but open interest remains (174.27 units)"
+  },
+  "recordSha256": "1f352bc889c6acee5864d8b5723021010c963c203266134c07a1f25c73151abc"
+}

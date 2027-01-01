@@ -1,0 +1,29 @@
+{
+  "id": "xyz:UMC#74",
+  "key": "xyz:UMC",
+  "episode": 74,
+  "peakGrade": "trap",
+  "peakDevBps": 1.6,
+  "peakNotionalUsd": 144014,
+  "peakTs": "2026-12-27T15:01:10.829Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-27T15-01-10-829Z.json",
+    "sampledAt": "2026-12-27T15:01:10.829Z"
+  },
+  "record": {
+    "asset": "xyz:UMC",
+    "oraclePx": "12.519",
+    "markPx": "12.521",
+    "openInterest": "11501.8",
+    "dayNtlVlm": "346.5716",
+    "funding": "0.0002041861",
+    "deviationBps": 1.5973165082666463
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 1.6,
+    "notionalUsd": 144014,
+    "reason": "no fresh prints (24h vol $347) but open interest remains (11,501.8 units)"
+  },
+  "recordSha256": "e2f146d1af8ceedfdb8eb8dbec6fbe55f2e77484b46276bb1b94b028be3e86ca"
+}

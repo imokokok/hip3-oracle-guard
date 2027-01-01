@@ -1,0 +1,29 @@
+{
+  "id": "para:AVGO#12",
+  "key": "para:AVGO",
+  "episode": 12,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 125700,
+  "peakTs": "2026-12-08T15:00:53.858Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-08T15-00-53-858Z.json",
+    "sampledAt": "2026-12-08T15:00:53.858Z"
+  },
+  "record": {
+    "asset": "para:AVGO",
+    "oraclePx": "310.4",
+    "markPx": "310.4",
+    "openInterest": "404.96",
+    "dayNtlVlm": "1656.1272",
+    "funding": "0.0000075",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 125700,
+    "reason": "no fresh prints (24h vol $1656) but open interest remains (404.96 units)"
+  },
+  "recordSha256": "ce040a00de04bbef1eab7fa8e8627afd8e7b06978ae8490c8dc8f565f4270801"
+}

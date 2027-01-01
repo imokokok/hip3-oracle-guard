@@ -1,0 +1,29 @@
+{
+  "id": "xyz:DRAM#37",
+  "key": "xyz:DRAM",
+  "episode": 37,
+  "peakGrade": "red",
+  "peakDevBps": 35,
+  "peakNotionalUsd": 109427178,
+  "peakTs": "2026-12-29T15:00:52.851Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-29T15-00-52-851Z.json",
+    "sampledAt": "2026-12-29T15:00:52.851Z"
+  },
+  "record": {
+    "asset": "xyz:DRAM",
+    "oraclePx": "39.565",
+    "markPx": "39.427",
+    "openInterest": "2775437.5999999996",
+    "dayNtlVlm": "82004996.1472000778",
+    "funding": "-0.0002159593",
+    "deviationBps": 35.00139498313291
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 35,
+    "notionalUsd": 109427178,
+    "reason": "OI-weighted deviation anomaly: 35.0bps on $109M notional — watch closely"
+  },
+  "recordSha256": "8498784c3b021652115bb017466e0d5f5ca728200bcfb66e591250678e014337"
+}

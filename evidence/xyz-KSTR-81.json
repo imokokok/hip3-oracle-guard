@@ -1,0 +1,29 @@
+{
+  "id": "xyz:KSTR#81",
+  "key": "xyz:KSTR",
+  "episode": 81,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 534059,
+  "peakTs": "2026-12-26T23:30:52.977Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-26T23-30-52-977Z.json",
+    "sampledAt": "2026-12-26T23:30:52.977Z"
+  },
+  "record": {
+    "asset": "xyz:KSTR",
+    "oraclePx": "17.576",
+    "markPx": "17.576",
+    "openInterest": "30385.7",
+    "dayNtlVlm": "4963.44632",
+    "funding": "-0.0000153793",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 534059,
+    "reason": "no fresh prints (24h vol $4963) but open interest remains (30,385.7 units)"
+  },
+  "recordSha256": "fe421c8f96003547c2c4c80092ef29020ddb434200455f53e73e71412995f336"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SP500#5",
+  "key": "xyz:SP500",
+  "episode": 5,
+  "peakGrade": "red",
+  "peakDevBps": 22,
+  "peakNotionalUsd": 483894527,
+  "peakTs": "2026-12-05T02:30:48.551Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-05T02-30-48-551Z.json",
+    "sampledAt": "2026-12-05T02:30:48.551Z"
+  },
+  "record": {
+    "asset": "xyz:SP500",
+    "oraclePx": "7255.6",
+    "markPx": "7271.6",
+    "openInterest": "66545.812",
+    "dayNtlVlm": "568780458.4824000597",
+    "funding": "0.0001143998",
+    "deviationBps": 22.003410528631935
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 22,
+    "notionalUsd": 483894527,
+    "reason": "OI-weighted deviation anomaly: 22.0bps on $484M notional — watch closely"
+  },
+  "recordSha256": "e9c56cd34ed6ff738631af517c0cab114bae3fdbb82f261ce52b742901e51ef7"
+}

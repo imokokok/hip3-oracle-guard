@@ -1,0 +1,29 @@
+{
+  "id": "xyz:TENCENT#1",
+  "key": "xyz:TENCENT",
+  "episode": 1,
+  "peakGrade": "trap",
+  "peakDevBps": 6.5,
+  "peakNotionalUsd": 917,
+  "peakTs": "2026-12-22T05:00:52.675Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-22T05-00-52-675Z.json",
+    "sampledAt": "2026-12-22T05:00:52.675Z"
+  },
+  "record": {
+    "asset": "xyz:TENCENT",
+    "oraclePx": "44.472",
+    "markPx": "44.501",
+    "openInterest": "20.6",
+    "dayNtlVlm": "606.8456",
+    "funding": "0.0000312293",
+    "deviationBps": 6.516707489718515
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 6.5,
+    "notionalUsd": 917,
+    "reason": "no fresh prints (24h vol $607) but open interest remains (20.6 units)"
+  },
+  "recordSha256": "042b9e1ca74fb42a21d0db273114447f5c0fde6b3caa98ae2695be274940705e"
+}

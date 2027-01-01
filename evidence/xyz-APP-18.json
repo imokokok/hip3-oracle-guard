@@ -1,0 +1,29 @@
+{
+  "id": "xyz:APP#18",
+  "key": "xyz:APP",
+  "episode": 18,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 125013,
+  "peakTs": "2026-12-12T21:30:55.887Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-12T21-30-55-887Z.json",
+    "sampledAt": "2026-12-12T21:30:55.887Z"
+  },
+  "record": {
+    "asset": "xyz:APP",
+    "oraclePx": "447.69",
+    "markPx": "447.69",
+    "openInterest": "279.24",
+    "dayNtlVlm": "4698.2656",
+    "funding": "-0.0000281089",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 125013,
+    "reason": "no fresh prints (24h vol $4698) but open interest remains (279.24 units)"
+  },
+  "recordSha256": "4bfe7ffa651dbf18a5237037077ccc4bf906ae83755d68649bddac3e0c297d42"
+}

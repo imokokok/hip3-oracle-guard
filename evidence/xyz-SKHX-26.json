@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SKHX#26",
+  "key": "xyz:SKHX",
+  "episode": 26,
+  "peakGrade": "red",
+  "peakDevBps": 40.4,
+  "peakNotionalUsd": 164907841,
+  "peakTs": "2026-12-05T23:00:55.537Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-05T23-00-55-537Z.json",
+    "sampledAt": "2026-12-05T23:00:55.537Z"
+  },
+  "record": {
+    "asset": "xyz:SKHX",
+    "oraclePx": "959.06",
+    "markPx": "955.2",
+    "openInterest": "172642.212",
+    "dayNtlVlm": "55002144.5188599676",
+    "funding": "-0.0003189214",
+    "deviationBps": 40.410385259630445
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 40.4,
+    "notionalUsd": 164907841,
+    "reason": "OI-weighted deviation anomaly: 40.4bps on $165M notional — watch closely"
+  },
+  "recordSha256": "4cb01c448591eadaa60066c1240964e7ac6e608dbc624bfc6670e6f12a0ba246"
+}

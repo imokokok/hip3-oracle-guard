@@ -1,0 +1,29 @@
+{
+  "id": "xyz:COHR#22",
+  "key": "xyz:COHR",
+  "episode": 22,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 64516,
+  "peakTs": "2026-12-31T20:00:52.578Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-31T20-00-52-578Z.json",
+    "sampledAt": "2026-12-31T20:00:52.578Z"
+  },
+  "record": {
+    "asset": "xyz:COHR",
+    "oraclePx": "239.41",
+    "markPx": "239.41",
+    "openInterest": "269.48",
+    "dayNtlVlm": "4786.7329",
+    "funding": "0.00000625",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 64516,
+    "reason": "no fresh prints (24h vol $4787) but open interest remains (269.48 units)"
+  },
+  "recordSha256": "83bc11cb350ba3881904630c5416cad304c93fd5bfa71361502d94589896d2af"
+}

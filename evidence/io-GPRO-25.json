@@ -1,0 +1,29 @@
+{
+  "id": "io:GPRO#25",
+  "key": "io:GPRO",
+  "episode": 25,
+  "peakGrade": "trap",
+  "peakDevBps": 7.8,
+  "peakNotionalUsd": 72254,
+  "peakTs": "2026-12-19T16:31:05.650Z",
+  "source": {
+    "snapshot": "snapshot-2026-12-19T16-31-05-650Z.json",
+    "sampledAt": "2026-12-19T16:31:05.650Z"
+  },
+  "record": {
+    "asset": "io:GPRO",
+    "oraclePx": "0.46055",
+    "markPx": "0.46091",
+    "openInterest": "156764.0",
+    "dayNtlVlm": "4988.231012",
+    "funding": "-0.0000706876",
+    "deviationBps": 7.810635481980679
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 7.8,
+    "notionalUsd": 72254,
+    "reason": "no fresh prints (24h vol $4988) but open interest remains (156,764 units)"
+  },
+  "recordSha256": "20ae2465be1b8a97bc67a2b7c2acf4db6c52abadc60903f6180966ca7d897949"
+}
