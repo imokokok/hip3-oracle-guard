@@ -1,0 +1,29 @@
+{
+  "id": "xyz:TWST#102",
+  "key": "xyz:TWST",
+  "episode": 102,
+  "peakGrade": "trap",
+  "peakDevBps": 5.9,
+  "peakNotionalUsd": 1210983,
+  "peakTs": "2027-01-01T21:30:49.367Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-01T21-30-49-367Z.json",
+    "sampledAt": "2027-01-01T21:30:49.367Z"
+  },
+  "record": {
+    "asset": "xyz:TWST",
+    "oraclePx": "118.22",
+    "markPx": "118.15",
+    "openInterest": "10249.54",
+    "dayNtlVlm": "4176.786",
+    "funding": "-0.0000359335",
+    "deviationBps": 5.924672027083637
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.9,
+    "notionalUsd": 1210983,
+    "reason": "no fresh prints (24h vol $4177) but open interest remains (10,249.54 units)"
+  },
+  "recordSha256": "a3f7cfc4100d8be45810b84467d5af31cc4de29f0ba9256128323a55b1a3a973"
+}
