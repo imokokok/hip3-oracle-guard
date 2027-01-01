@@ -1,0 +1,29 @@
+{
+  "id": "para:30Y#14",
+  "key": "para:30Y",
+  "episode": 14,
+  "peakGrade": "trap",
+  "peakDevBps": 5.4,
+  "peakNotionalUsd": 85493,
+  "peakTs": "2027-01-01T15:00:47.793Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-01T15-00-47-793Z.json",
+    "sampledAt": "2027-01-01T15:00:47.793Z"
+  },
+  "record": {
+    "asset": "para:30Y",
+    "oraclePx": "5.587",
+    "markPx": "5.584",
+    "openInterest": "15310.4",
+    "dayNtlVlm": "3770.57856",
+    "funding": "0.00000125",
+    "deviationBps": 5.372492836676422
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 5.4,
+    "notionalUsd": 85493,
+    "reason": "no fresh prints (24h vol $3771) but open interest remains (15,310.4 units)"
+  },
+  "recordSha256": "33c36d51c4da690ccf37a81e9287247b4463991f5f0d8ba97e2553a8453e4c6d"
+}
