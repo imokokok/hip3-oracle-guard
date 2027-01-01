@@ -1,0 +1,29 @@
+{
+  "id": "para:BTCD#39",
+  "key": "para:BTCD",
+  "episode": 39,
+  "peakGrade": "trap",
+  "peakDevBps": 11.1,
+  "peakNotionalUsd": 717208,
+  "peakTs": "2027-01-01T10:00:48.051Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-01T10-00-48-051Z.json",
+    "sampledAt": "2027-01-01T10:00:48.051Z"
+  },
+  "record": {
+    "asset": "para:BTCD",
+    "oraclePx": "55.93978",
+    "markPx": "56.0021",
+    "openInterest": "12806.8",
+    "dayNtlVlm": "1228.7084",
+    "funding": "0.0000095819",
+    "deviationBps": 11.128154122791772
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 11.1,
+    "notionalUsd": 717208,
+    "reason": "no fresh prints (24h vol $1229) but open interest remains (12,806.8 units)"
+  },
+  "recordSha256": "cb2beaad5ce102c4bad451cd353216c36eb235d63d0edac5d1083cc795a61c33"
+}
