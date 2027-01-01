@@ -1,0 +1,29 @@
+{
+  "id": "xyz:SSI#4",
+  "key": "xyz:SSI",
+  "episode": 4,
+  "peakGrade": "trap",
+  "peakDevBps": 0,
+  "peakNotionalUsd": 41346,
+  "peakTs": "2027-01-01T15:00:47.793Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-01T15-00-47-793Z.json",
+    "sampledAt": "2027-01-01T15:00:47.793Z"
+  },
+  "record": {
+    "asset": "xyz:SSI",
+    "oraclePx": "112.05",
+    "markPx": "112.05",
+    "openInterest": "369.0",
+    "dayNtlVlm": "4927.866",
+    "funding": "0.0000116974",
+    "deviationBps": 0
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0,
+    "notionalUsd": 41346,
+    "reason": "no fresh prints (24h vol $4928) but open interest remains (369 units)"
+  },
+  "recordSha256": "6b7bbc8e26fa6d5f619caefc713af4e332ec314c8a203ef403535970cdb3ac4c"
+}
