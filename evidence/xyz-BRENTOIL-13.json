@@ -1,0 +1,29 @@
+{
+  "id": "xyz:BRENTOIL#13",
+  "key": "xyz:BRENTOIL",
+  "episode": 13,
+  "peakGrade": "red",
+  "peakDevBps": 29.4,
+  "peakNotionalUsd": 104501342,
+  "peakTs": "2027-01-01T13:30:48.068Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-01T13-30-48-068Z.json",
+    "sampledAt": "2027-01-01T13:30:48.068Z"
+  },
+  "record": {
+    "asset": "xyz:BRENTOIL",
+    "oraclePx": "89.852",
+    "markPx": "89.589",
+    "openInterest": "1166452.8200000001",
+    "dayNtlVlm": "48105287.547939986",
+    "funding": "-0.0001054938",
+    "deviationBps": 29.3562825793351
+  },
+  "recomputed": {
+    "grade": "red",
+    "devBps": 29.4,
+    "notionalUsd": 104501342,
+    "reason": "OI-weighted deviation anomaly: 29.4bps on $105M notional — watch closely"
+  },
+  "recordSha256": "ac25747102cd9379c6951c0649c108e409db873f3add6337b939bea1da76ee3e"
+}
