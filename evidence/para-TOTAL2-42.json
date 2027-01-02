@@ -1,0 +1,29 @@
+{
+  "id": "para:TOTAL2#42",
+  "key": "para:TOTAL2",
+  "episode": 42,
+  "peakGrade": "trap",
+  "peakDevBps": 0.9,
+  "peakNotionalUsd": 300486,
+  "peakTs": "2027-01-02T06:30:51.929Z",
+  "source": {
+    "snapshot": "snapshot-2027-01-02T06-30-51-929Z.json",
+    "sampledAt": "2027-01-02T06:30:51.929Z"
+  },
+  "record": {
+    "asset": "para:TOTAL2",
+    "oraclePx": "760.121",
+    "markPx": "760.19",
+    "openInterest": "395.278",
+    "dayNtlVlm": "428.6728",
+    "funding": "0.0000075",
+    "deviationBps": 0.9076678198881024
+  },
+  "recomputed": {
+    "grade": "trap",
+    "devBps": 0.9,
+    "notionalUsd": 300486,
+    "reason": "no fresh prints (24h vol $429) but open interest remains (395.28 units)"
+  },
+  "recordSha256": "be627a37b6588b962e4661f7b8ffe6a5e840ab3c9b0e25cf37fb32564ba806d4"
+}
